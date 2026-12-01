@@ -30,7 +30,7 @@ REHEARSAL = [
 SHOW = [
     ("09:30–09:35", "5", "開場", "—", "—"),
     ("09:35–09:50", "15", "雄商熱音", "6", "〈傾雨〉〈背叛〉〈我活著〉；<b>已定</b>（原〈偷偷愛〉〈想去海邊〉〈倔強〉作廢）"),
-    ("", "", "撤除所有樂器", "—", '<a class="il" href="./handbook.html#teardown">小幫手。撤場要點</a>'),
+    ("", "", "撤除所有樂器", "—", '<a class="il" href="./handbook.html#teardown">小幫手撤場要點（舞台頁）</a>'),
     ("09:50–10:05", "15", "瑞祥熱音", "9", "〈安平之光〉〈牆一根〉〈不夜城〉"),
     ("10:05–10:13", "8", "雄商熱舞", "14", "四首合計 7:36"),
     ("10:13–10:18", "5", "雄中熱舞", "7", "音檔 4:52"),
@@ -275,7 +275,7 @@ a.jump b{{color:var(--brand2)}}
       <div class="drumfig">{{DRUM_ELEV}}</div>
       <div class="note">銅鈸分屬：④ 17″、⑦ 19″ 暨鈸架由<b>廠商</b>隨器材帶；⑥ 18″ 由<b>學生自備</b>。餘鼓件由音響音控組布置，收工按此八組逆序撤。</div>
     </div>
-    <div class="panel"><h2>換場步驟<em>樂器類 · 小幫手</em></h2>
+    <div class="panel" id="teardown"><h2>換場步驟<em>樂器類 · 小幫手</em></h2>
       <p style="font-size:13.5px;margin:4px 0">① 先拔樂器端 input（約 12 條）② DI 與音箱連接線拆離 ③ DI 移至舞台後，保留總線 ④ 鼓組至少 4 人：一人抓兩把位、一人翻鼓、兩人抬主體。</p>
       <div class="note">要壓到 5 分，須 6 人預訓；否則按 15–20 分計。</div>
     </div>
@@ -324,12 +324,18 @@ function show(k){{
 pills.addEventListener("click", e => {{ const b = e.target.closest(".pill"); if(b) show(b.dataset.go); }});
 const first = localStorage.getItem(KEY);
 const hash = location.hash.replace("#", "");
-if (hash === "stage") {{
-  show("stage");
+function goAnchor(id){{
+  const el = document.getElementById(id);
+  if(!el) return false;
+  const sec = el.closest("section.view");
+  if(sec) show(sec.dataset.v);
+  el.scrollIntoView({{block:"start"}});
+  return true;
+}}
+if (hash && views.some(v => v.dataset.v === hash)) {{
+  show(hash);
   window.scrollTo({{top:0, behavior:"instant"}});
-}} else if (hash === "teardown" || hash === "install") {{
-  show(hash === "install" ? "eq" : "fix");
-  document.getElementById(hash).scrollIntoView({{block: "start"}});
+}} else if (hash && goAnchor(hash)) {{
 }} else {{
   show(views.some(v => v.dataset.v === first) ? first : "day");
 }}
@@ -360,8 +366,7 @@ document.addEventListener("click", e => {{
   if (u.pathname !== location.pathname) return;
   e.preventDefault();
   const h = u.hash.slice(1);
-  show(h === "install" ? "eq" : h === "stage" ? "stage" : "fix");
-  document.getElementById(h).scrollIntoView({{ block: "start" }});
+  goAnchor(h);
   history.replaceState(null, "", "#" + h);
 }});
 
