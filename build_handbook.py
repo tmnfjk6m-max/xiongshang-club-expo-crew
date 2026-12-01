@@ -17,7 +17,7 @@ REHEARSAL = [
     ("7:56–7:59", "3", "瑞祥熱舞", "音檔 2:25；麥 1；畢遞麥給社長"),
     ("7:59–8:04", "5", "雄商韓舞", "音檔 9:30"),
     ("8:04–8:09", "5", "雄商街文", "音檔 12:49；無線手握麥克風 3（至多）；外置效果器插件，需提前安裝"),
-    ("8:09–8:24", "15", "工作人員布置樂器設備", "鼓組、kb、吉他／貝斯音箱、譜架麥架<br><a class=\"il\" href=\"./handbook.html#install\">小幫手彩排換檔手冊</a>"),
+    ("8:09–8:24", "15", "工作人員布置樂器設備", "鼓組、kb、吉他／貝斯音箱、譜架麥架<br><a class=\"il\" href=\"./handbook.html#stage\">小幫手換檔手冊（舞台頁）</a>"),
     ("8:24–8:34", "10", "雄商民吉", "無線手握麥克風 1（主唱）、吉他音箱 2（與前鎮共用）、導線"),
     ("8:34–8:44", "10", "前鎮吉他", "無線手握麥克風 1（主唱）、導線 2、吉他音箱 2（沿用民吉）、木箱鼓收音麥克風 1"),
     ("8:44–8:54", "10", "瑞祥熱音", "無線手握麥克風 2（至多：主唱＋1）、吉他音箱 2、貝斯音箱 1、kb 音箱 1、kb 1、鼓 1、譜架 1、麥架 1、kb 架 1"),
@@ -193,7 +193,7 @@ a.jump b{{color:var(--brand2)}}
   <section class="view" data-v="reh" hidden>
     <div class="panel"><h2>彩排流程<em>7:45–9:04</em></h2>
       <div class="tw">{rows(REHEARSAL, ["時間","分","內容","備註"])}</div>
-      <div class="note">8:09–8:24 為布樂器硬窗口；此段一亂，後段全亂。</div>
+      <div class="note">8:09–8:24 為布樂器硬窗口；此段一亂，後段全亂。步驟與配置已移入<a class="il" href="./handbook.html#stage">「舞台」頁〈彩排換檔時間〉</a>。</div>
     </div>
   </section>
 
@@ -221,21 +221,6 @@ a.jump b{{color:var(--brand2)}}
       </tbody></table></div>
       <div class="note">資料來自彩排備註欄；正式演出同此配置。<b>麥以主唱一支為準，惟瑞祥、雄商熱音至多 2 支、雄商街文至多 3 支</b>；同場同時佔用、不累加；唱歌麥故障由音控判定後以來賓麥替代，不作各團備份之用。</div>
     </div>
-    <div class="panel" id="install"><h2>彩排換檔時間<em>15 分窗口 · 小幫手</em></h2>
-      <div class="tl">
-        <div class="ev"><div class="t">0–1 分</div><div class="c"><h4>清台定位</h4><p>爵士鼓置<b>最後正中、貼背板</b>，<b>鼓後不置音箱</b>；吉他一置<b>面對舞台之左</b>、吉他二置<b>面對舞台之右</b>；鋼琴置<b>最左</b>、低音貝斯置<b>最右</b>（皆以面向舞台為準）。舞台前緣左右各置監聽 1 顆；鼓手面向舞台<b>右側腳下另置監聽 1 顆</b>。</p></div></div>
-        <div class="ev"><div class="t">1–7 分</div><div class="c"><h4>鼓組</h4><p>主體先落、再上通鼓、最後鈸；四人協作，一人抓兩把位。18 吋鈸由鼓手自備，確認已帶。</p></div></div>
-        <div class="ev"><div class="t">7–9 分</div><div class="c"><h4>鍵盤</h4><p>X 架展開→琴上架→延音踏板僅 Output 接 DI；電源用原廠件。</p></div></div>
-        <div class="ev"><div class="t">9–12 分</div><div class="c"><h4>吉他／貝斯音箱</h4><p>就位後朝樂手，留出監聽角度；木吉他與電吉他共用者，DI 先行換接。</p></div></div>
-        <div class="ev"><div class="t">12–14 分</div><div class="c"><h4>譜架與麥架</h4><p>依該團需求單配置；麥架先立、後調高度，線材沿架身綁固。</p></div></div>
-        <div class="ev"><div class="t">14–15 分</div><div class="c"><h4>收尾</h4><p>走線貼地、DI 貼團名標；空出台前通道，回報舞台總監「就緒」。</p></div></div>
-      </div>
-      <div class="note">此序依 12/01 聽記與 8/24 起彩時限擬，未經實地演練；8/18 預訓時按此跑一次再定稿。</div>
-      <div class="alert"><b>趕不上就不硬撐</b>——逾 8:24 未就緒，回報舞台總監，由總召決定縮該團彩排或順延。</div>
-
-      
-    </div>
-
     <div class="panel"><h2>訊號與供電<em>兩張圖</em></h2>
       <p style="font-size:13.5px;margin:4px 0">樂器 → DI Box（一進二出）：一路主系統、一路樂手音箱。<br>
       無線麥：手握麥克風 → 接收器 → 聲卡 → 電腦；電腦 3.5 mm 輸出 → 混音器。</p>
@@ -270,9 +255,19 @@ a.jump b{{color:var(--brand2)}}
       <p style="font-size:13.5px;margin:4px 0">監聽三顆：前緣左右各一（朝內）、鼓手腳下又一（朝鼓手）。<b>鼓手最易聽不見自己</b>，此顆不可省。</p>
       <div class="alert"><b>鼓後不留音箱</b>——凡圖上有音箱置於鼓組之後者，皆錯；回聲與低頻會糊成一團。</div>
     </div>
-    <div class="panel"><h2>換場步驟<em>樂器類 · 小幫手</em></h2>
-      <p style="font-size:13.5px;margin:4px 0">① 先拔樂器端 input（約 12 條）② DI 與音箱連接線拆離 ③ DI 移至舞台後，保留總線 ④ 鼓組至少 4 人：一人抓兩把位、一人翻鼓、兩人抬主體。</p>
-      <div class="note">要壓到 5 分，須 6 人預訓；否則按 15–20 分計。</div>
+    <div class="panel" id="install"><h2>彩排換檔時間<em>15 分窗口 · 小幫手</em></h2>
+      <div class="tl">
+        <div class="ev"><div class="t">0–1 分</div><div class="c"><h4>清台定位</h4><p>爵士鼓置<b>最後正中、貼背板</b>，<b>鼓後不置音箱</b>；吉他一置<b>面對舞台之左</b>、吉他二置<b>面對舞台之右</b>；鋼琴置<b>最左</b>、低音貝斯置<b>最右</b>（皆以面向舞台為準）。舞台前緣左右各置監聽 1 顆；鼓手面向舞台<b>右側腳下另置監聽 1 顆</b>。</p></div></div>
+        <div class="ev"><div class="t">1–7 分</div><div class="c"><h4>鼓組</h4><p>主體先落、再上通鼓、最後鈸；四人協作，一人抓兩把位。18 吋鈸由鼓手自備，確認已帶。</p></div></div>
+        <div class="ev"><div class="t">7–9 分</div><div class="c"><h4>鍵盤</h4><p>X 架展開→琴上架→延音踏板僅 Output 接 DI；電源用原廠件。</p></div></div>
+        <div class="ev"><div class="t">9–12 分</div><div class="c"><h4>吉他／貝斯音箱</h4><p>就位後朝樂手，留出監聽角度；木吉他與電吉他共用者，DI 先行換接。</p></div></div>
+        <div class="ev"><div class="t">12–14 分</div><div class="c"><h4>譜架與麥架</h4><p>依該團需求單配置；麥架先立、後調高度，線材沿架身綁固。</p></div></div>
+        <div class="ev"><div class="t">14–15 分</div><div class="c"><h4>收尾</h4><p>走線貼地、DI 貼團名標；空出台前通道，回報舞台總監「就緒」。</p></div></div>
+      </div>
+      <div class="note">此序依 12/01 聽記與 8/24 起彩時限擬，未經實地演練；8/18 預訓時按此跑一次再定稿。</div>
+      <div class="alert"><b>趕不上就不硬撐</b>——逾 8:24 未就緒，回報舞台總監，由總召決定縮該團彩排或順延。</div>
+
+      
     </div>
     <div class="panel"><h2>鼓件拆分<em>八組・撤收反序</em></h2>
       <p style="font-size:13.5px;margin:4px 0">撤收自 ⑧ 落地鼓起、至 ① 鼓椅止；鈸先卸、鼓後移。兩人一組、一人抓兩把位，鼓主體另需二人抬。</p>
@@ -280,8 +275,12 @@ a.jump b{{color:var(--brand2)}}
       <div class="drumfig">{{DRUM_ELEV}}</div>
       <div class="note">銅鈸分屬：④ 17″、⑦ 19″ 暨鈸架由<b>廠商</b>隨器材帶；⑥ 18″ 由<b>學生自備</b>。餘鼓件由音響音控組布置，收工按此八組逆序撤。</div>
     </div>
+    <div class="panel"><h2>換場步驟<em>樂器類 · 小幫手</em></h2>
+      <p style="font-size:13.5px;margin:4px 0">① 先拔樂器端 input（約 12 條）② DI 與音箱連接線拆離 ③ DI 移至舞台後，保留總線 ④ 鼓組至少 4 人：一人抓兩把位、一人翻鼓、兩人抬主體。</p>
+      <div class="note">要壓到 5 分，須 6 人預訓；否則按 15–20 分計。</div>
+    </div>
     <div class="panel"><h2>與換檔之呼應<em>0–1 分</em></h2>
-      <p style="font-size:13.5px;margin:4px 0">清台定位一步即在於此：<b>先鼓、後琴、再吉他</b>，一台音箱對一位樂手，最後補前緣監聽。<a class="il" href="./handbook.html#install">小幫手彩排換檔 →</a></p>
+      <p style="font-size:13.5px;margin:4px 0">清台定位一步即在於此：<b>先鼓、後琴、再吉他</b>，一台音箱對一位樂手，最後補前緣監聽。<a class="il" href="./handbook.html#stage">本頁〈彩排換檔時間〉↑</a></p>
     </div>
   </section>
 
