@@ -55,6 +55,17 @@ html[data-theme="dark"] a.il{color:var(--accent)}
 .todo .src{font-style:normal;font-size:10px;border:1px solid var(--line);border-radius:5px;padding:0 4px;margin-left:6px;color:var(--sub);vertical-align:1px}
 .todo input:checked + span{color:var(--sub);text-decoration:line-through}
 .prog{font-size:12px;color:var(--sub);margin-bottom:6px}
+.steps{list-style:none;margin:6px 0 0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:8px;align-items:flex-start;padding:11px 0;border-top:1px dashed var(--line)}
+.steps li:first-child{border-top:0;padding-top:4px}
+.steps li::before{content:counter(s);flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand);color:#fff;
+ font-size:12px;font-weight:700;line-height:22px;text-align:center;font-family:ui-monospace,Menlo,monospace;margin-top:1px}
+.steps label{display:flex;gap:8px;align-items:flex-start;cursor:pointer;flex:1}
+.steps input{width:20px;height:20px;margin:2px 0 0;flex:0 0 auto;accent-color:var(--brand2)}
+.steps span{font-size:14px;line-height:1.6}
+.steps b{color:var(--brand2)}
+.steps code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;background:var(--pill);padding:0 4px;border-radius:4px}
+.steps input:checked ~ span{color:var(--sub);text-decoration:line-through}
 .note{font-size:12px;color:var(--sub);margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .chips span{font-size:12px;background:var(--pill);color:var(--pill-ink);border-radius:8px;padding:3px 9px}

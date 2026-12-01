@@ -136,6 +136,17 @@ html[data-theme="dark"] a.il{{color:var(--accent)}}
 .todo .src{{font-style:normal;font-size:10px;border:1px solid var(--line);border-radius:5px;padding:0 4px;margin-left:6px;color:var(--sub);vertical-align:1px}}
 .todo input:checked + span{{color:var(--sub);text-decoration:line-through}}
 .prog{{font-size:12px;color:var(--sub);margin-bottom:6px}}
+.steps{{list-style:none;margin:6px 0 0;padding:0;counter-reset:s}}
+.steps li{{counter-increment:s;display:flex;gap:8px;align-items:flex-start;padding:11px 0;border-top:1px dashed var(--line)}}
+.steps li:first-child{{border-top:0;padding-top:4px}}
+.steps li::before{{content:counter(s);flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand);color:#fff;
+ font-size:12px;font-weight:700;line-height:22px;text-align:center;font-family:ui-monospace,Menlo,monospace;margin-top:1px}}
+.steps label{{display:flex;gap:8px;align-items:flex-start;cursor:pointer;flex:1}}
+.steps input{{width:20px;height:20px;margin:2px 0 0;flex:0 0 auto;accent-color:var(--brand2)}}
+.steps span{{font-size:14px;line-height:1.6}}
+.steps b{{color:var(--brand2)}}
+.steps code{{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;background:var(--pill);padding:0 4px;border-radius:4px}}
+.steps input:checked ~ span{{color:var(--sub);text-decoration:line-through}}
 .note{{font-size:12px;color:var(--sub);margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)}}
 .chips{{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}}
 .chips span{{font-size:12px;background:var(--pill);color:var(--pill-ink);border-radius:8px;padding:3px 9px}}
@@ -201,6 +212,23 @@ a.jump b{{color:var(--brand2)}}
       <div class="tw">{rows(REHEARSAL, ["時間","分","內容","備註"])}</div>
       <div class="note">8:09–8:24 為布樂器硬窗口；此段一亂，後段全亂。步驟與配置已移入<a class="il" href="./handbook.html#stage">「舞台」頁〈彩排換檔時間〉</a>。</div>
       <a class="dl" href="./rehearsal-sheet.pdf" download>⤓ 下載彩排表 PDF</a><span style="font-size:12px;color:var(--sub)">A4 橫式・一頁・可列印</span>
+    </div>
+
+    <div class="panel" id="setup">
+      <h2>全體待辦清單<em id="setprog">0 / 7 · 樂團布置小幫手</em></h2>
+      <div class="prog">依號次做，不跳步；勾選存於本機。八分鐘內全畢，逾時回報舞台總監。</div>
+      <ol class="steps">
+        <li><label><input type="checkbox" data-k="s1"><span><b>鼓件定位</b>——所有爵士鼓件置於<b>舞台中央</b>（貼背板），鼓面朝觀眾席；<b>鼓後不置音箱</b>。</span></label></li>
+        <li><label><input type="checkbox" data-k="s2"><span><b>音箱就位</b>——對應音箱各歸其位：鋼琴、吉他一在左，吉他二、低音吉他在右；<b>一台對一樂手</b>，音箱朝樂手，不作左右對稱之裝飾擺法。</span></label></li>
+        <li><label><input type="checkbox" data-k="s3"><span><b>一箱一 DI</b>——逐台核對：<b>每個音箱都有自己的 DI box</b>，四台音箱即四個 DI，不共用、不串接；DI 貼團名標。</span></label></li>
+        <li><label><input type="checkbox" data-k="s4"><span><b>LINK → 音箱</b>——DI 之 <code>LINK</code> 接口以 <b>6.3 mm</b> 導線接音箱 <code>INPUT</code>；直通、不再放大。</span></label></li>
+        <li><label><input type="checkbox" data-k="s5"><span><b>OUT → 平衡</b>——DI 之 <code>OUT</code> 接口以 <b>XLR</b> 接混音系統對應之平衡輸入，一軌一路，音量交由混音器增益。</span></label></li>
+        <li><label><input type="checkbox" data-k="s6"><span><b>INPUT ← 樂器</b>——DI 之 <code>INPUT</code> 以 <b>6.3 mm</b> 接樂器：吉他、貝斯取樂器自身輸出，鍵盤取延音踏板 <code>OUTPUT</code>。</span></label></li>
+        <li><label><input type="checkbox" data-k="s7"><span><b>多孔插座</b>——分<b>兩前兩後</b>置於台上：前緣左右各一、後緣左右各一；線貼地綁固，不橫越台前通道。</span></label></li>
+      </ol>
+      <div class="alert"><b>三條鐵律</b>——POWER＝ON、LIFT＝EARTH、衰減＝0dB；撥定即不再動，換場換琴亦不切 20dB。</div>
+      <div class="alert"><b>LINK 只出不入</b>——音箱端訊號萬不可回灌 DI；藍燈不亮，先查 9V 電池與插頭。</div>
+      <div class="note">此單為 8:09–8:24 布樂器窗口而設，與<a class="il" href="./stage.html#install">舞台頁〈彩排換檔時間〉</a>同一口徑；DI 兩面接法見<a class="il" href="./stage.html#route">〈訊號走向〉</a>。</div>
     </div>
   </section>
 
@@ -282,7 +310,7 @@ a.jump b{{color:var(--brand2)}}
       <div class="alert"><b>LINK 只出不入</b>——音箱端訊號萬不可回灌 DI；XLR 一路直入混音器，不繞經音箱。</div>
       <div class="fig vid">
         __ROUTE_VIDEO__
-        <p class="vcap">兩段示範隨片走：先看第一段，再看第二段；合之即一進二出全路。</p>
+        <p class="vcap">三段示範隨片走：先看第一段，再看第二段、第三段；合之即一進二出全路。</p>
       </div>
     </div>
     <div class="panel" id="install"><h2>彩排換檔時間<em>15 分窗口 · 小幫手</em></h2>
@@ -388,6 +416,23 @@ boxes.forEach(b => {{
 }});
 paint();
 
+/* 布置待辦（彩排表頁） */
+const sboxes = [...document.querySelectorAll(".steps input")];
+const sprog = document.getElementById("setprog");
+const sdone = JSON.parse(localStorage.getItem("xs-hb-setup") || "[]");
+function spaint(){{
+  const n = sboxes.filter(b => b.checked).length;
+  if(sprog) sprog.textContent = n + " / " + sboxes.length + " · 樂團布置小幫手";
+}}
+sboxes.forEach(b => {{
+  if(sdone.includes(b.dataset.k)) b.checked = true;
+  b.addEventListener("change", () => {{
+    localStorage.setItem("xs-hb-setup", JSON.stringify(sboxes.filter(x => x.checked).map(x => x.dataset.k)));
+    spaint();
+  }});
+}});
+spaint();
+
 /* 同頁錨點：不重載，直接切頁並捲動 */
 document.addEventListener("click", e => {{
   const a = e.target.closest("a.il");
@@ -411,6 +456,7 @@ if(localStorage.getItem("xs-theme") === "dark") document.documentElement.dataset
 VIDEOS = [
     ("media/route-step1.mp4", "第一段", "XLR 出混音系統——對應上圖 ③"),
     ("media/route-step2.mp4", "第二段", "LINK 直通音箱、INPUT 接樂器——對應上圖 ②①"),
+    ("media/route-step3.mp4", "第三段", "6.3 mm 導線先入 DIBOX INPUT，另一端再接吉他 Output——對應上圖 ①"),
 ]
 
 
