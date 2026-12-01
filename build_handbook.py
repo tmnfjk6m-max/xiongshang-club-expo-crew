@@ -44,18 +44,7 @@ SHOW = [
     ("11:24–11:29", "5", "謝幕", "—", "—"),
 ]
 
-PENDING = [
-    ("簽到", "二簽 9:00 與熱音兩團彩排至 9:04 衝突，宜改 8:50 或准補簽", "單"),
-    ("彩排", "各團 3–5 分要跑 7–13 分音檔，僅足走位；宜定「走位＋抽段」說法", "單"),
-    ("名稱", "口稱「熱舞」「街舞」，紙本作「熱舞」「街文」，對外寫法待統一", "單"),
-    ("布幕", "已定 ㄇ 字型桁架架高，布幕不落地（原貓字／口字作廢）", "定"),
-    ("人力", "換場壓到 5 分需 6 人預訓，現僅 2–3 名小幫手", "聽"),
-    ("鈸", "18 吋銅鈸須鼓手自備，未回覆", "聽"),
-    ("音檔", "音檔傳輸（雲端／LINE 雙備）與現場播放人未定", "聽"),
-    ("接電", "後台門開啟與 4 條插座配置，需校方配合", "聽"),
-    ("拾音", "吉他拾音孔未逐把確認；骨傳導貼片為備案", "聽"),
-    ("帳篷", "帳篷高度對外文件一律寫 90 cm（原誤記 30 cm）", "聽"),
-]
+PENDING = []
 
 def rows(data, cols):
     out = []
@@ -85,6 +74,9 @@ pend = "".join(
     f'<label class="todo"><input type="checkbox" data-k="{i}"><span><b>{tag}</b>　{html.escape(txt)}'
     f'<i class="src">{src}</i></span></label>'
     for i, (tag, txt, src) in enumerate(PENDING))
+pend_note = '<div class="note">標〔單〕者出節目單 v1.1，標〔聽〕者出兩場聽記；重複者已併。</div>' if PENDING else ''
+if not pend:
+    pend = '<div class="note" style="margin:8px 0">現無待決。原列十項已依旨撤去，存檔見版本 v1.6。</div>'
 
 TPL = f'''<!DOCTYPE html>
 <html lang="zh-Hant" data-theme="light">
@@ -305,7 +297,7 @@ a.jump b{{color:var(--brand2)}}
     <div class="panel"><h2>待決<em id="prog">0 / {len(PENDING)}</em></h2>
       <div class="prog">勾選存於本機；現場收斂後回報總召。</div>
       {pend}
-      <div class="note">標〔單〕者出節目單 v1.1，標〔聽〕者出兩場聽記；重複者已併。</div>
+      {pend_note}
     </div>
   </section>
 </div>
