@@ -10,17 +10,13 @@ jobs:
         env:
           NTFY_URL: ${{ secrets.NTFY_URL }}
           REPO: ${{ github.repository }}
-          ACTOR: ${{ github.actor }}
           BRANCH: ${{ github.ref_name }}
-          COMMIT_MSG: ${{ github.event.head_commit.message }}
           COMPARE: ${{ github.event.compare }}
         run: |
           if [ -z "$NTFY_URL" ]; then echo "NTFY_URL 未設定，略過"; exit 0; fi
-          TITLE="PUSH ${REPO}@${BRANCH}"
-          BODY="$(printf '%s 推了 %s\n%s' "$ACTOR" "$BRANCH" "$(printf '%s' "$COMMIT_MSG" | head -n1)")"
           curl -sf -X POST "$NTFY_URL" \
-            -H "Title: $TITLE" \
+            -H "Title: PUSH ${REPO}@${BRANCH}" \
             -H "Tags: rocket" \
             -H "Priority: default" \
             -H "Click: $COMPARE" \
-            --data-binary "$BODY"
+            --data-binary "雄商幕后人员手册已更新。"
