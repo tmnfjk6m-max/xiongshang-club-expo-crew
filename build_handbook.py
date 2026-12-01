@@ -244,9 +244,9 @@ a.jump b{{color:var(--brand2)}}
       </div>
       <div class="note">此序依 12/01 聽記與 8/24 起彩時限擬，未經實地演練；8/18 預訓時按此跑一次再定稿。</div>
       <div class="alert"><b>趕不上就不硬撐</b>——逾 8:24 未就緒，回報舞台總監，由總召決定縮該團彩排或順延。</div>
-    </div>
 
-    <div class="panel"><h2>爵士鼓鼓件拆分<em>八組</em></h2>
+      <h3 style="font-size:15px;margin:18px 0 2px">鼓件拆分<em style="font-style:normal;font-size:12px;color:#9a9487;margin-left:6px">八組・「1–7 分 鼓組」之細目</em></h3>
+      <p style="font-size:13.5px;margin:4px 0">上組按號碼上、下組按號碼撤：① 鼓椅先落、⑧ 落地鼓最後上；撤收反序。兩人一組、一人抓兩把位。</p>
       <div class="drumfig">{{DRUM_PLAN}}</div>
       <div class="drumfig">{{DRUM_ELEV}}</div>
       <div class="note">銅鈸分屬：④ 17″、⑦ 19″ 暨鈸架由<b>廠商</b>隨器材帶；⑥ 18″ 由<b>學生自備</b>。餘鼓件由音響音控組布置，收工按此八組逆序撤。</div>
