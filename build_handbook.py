@@ -245,6 +245,12 @@ a.jump b{{color:var(--brand2)}}
       <div class="note">此序依 12/01 聽記與 8/24 起彩時限擬，未經實地演練；8/18 預訓時按此跑一次再定稿。</div>
       <div class="alert"><b>趕不上就不硬撐</b>——逾 8:24 未就緒，回報舞台總監，由總召決定縮該團彩排或順延。</div>
 
+      <h3 style="font-size:15px;margin:18px 0 2px">舞台配置<em style="font-style:normal;font-size:12px;color:#9a9487;margin-left:6px">定稿 v5・「0–1 分 清台定位」之所本</em></h3>
+      <figure class="fig">
+        <a href="./stage-plan.png" target="_blank" rel="noopener"><img src="./stage-plan.png" alt="雄商社展舞台配置圖：爵士鼓置背板正中，鋼琴居最左、低音吉他居最右，四台音箱分指樂手，前緣左右監聽朝內，鼓手腳下另置監聽"></a>
+        <figcaption>平面示意，非比例尺。鼓組面朝觀眾席、鼓手背對觀眾；下緣為觀眾席（↓ 方向）。定稿 v5；<b>點圖可開原圖放大</b>。</figcaption>
+      </figure>
+
       <h3 style="font-size:15px;margin:18px 0 2px">鼓件拆分<em style="font-style:normal;font-size:12px;color:#9a9487;margin-left:6px">八組・「1–7 分 鼓組」之細目</em></h3>
       <p style="font-size:13.5px;margin:4px 0">上組按號碼上、下組按號碼撤：① 鼓椅先落、⑧ 落地鼓最後上；撤收反序。兩人一組、一人抓兩把位。</p>
       <div class="drumfig">{{DRUM_PLAN}}</div>
@@ -261,12 +267,7 @@ a.jump b{{color:var(--brand2)}}
   </section>
 
   <section class="view" data-v="stage" hidden>
-    <div class="panel"><h2>舞台配置<em>定稿 v5</em></h2>
-      <figure class="fig">
-        <a href="./stage-plan.png" target="_blank" rel="noopener"><img src="./stage-plan.png" alt="雄商社展舞台配置圖：爵士鼓置背板正中，鋼琴居最左、低音吉他居最右，四台音箱分指樂手，前緣左右監聽朝內，鼓手腳下另置監聽"></a>
-        <figcaption>平面示意，非比例尺。鼓組面朝觀眾席、鼓手背對觀眾；下緣為觀眾席（↓ 方向）。定稿 v5；<b>點圖可開原圖放大</b>。</figcaption>
-      </figure>
-    </div>
+    <div class="note" style="margin:6px 0 12px">配置圖已併入〈彩排換檔時間・0–1 分清台定位〉（見「器材與麥」頁）；此頁留定位口訣、音箱與監聽。</div>
     <div class="panel"><h2>七句話定位<em>照喊即可</em></h2>
       <div class="tw"><table class="narrow"><thead><tr><th>位置</th><th>放什麼 · 朝向</th></tr></thead><tbody>
         <tr><td>最後正中，貼背板</td><td>爵士鼓／鼓面朝觀眾席；<b>鼓後不置音箱</b></td></tr>
