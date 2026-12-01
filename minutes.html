@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12305c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>聽記原稿 · 雄商社展 12/19</title>
+<style>
+:root{
+  --bg:#f5f6f8; --card:#fff; --ink:#111820; --sub:#5a6672; --line:#e4e8ee;
+  --brand:#12305c; --brand2:#2a6a9e; --accent:#d99a2b; --pill:#eef2f7; --pill-ink:#3b4a5c;
+  --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
+}
+html[data-theme="dark"]{
+  --bg:#0d1218; --card:#161e27; --ink:#e9eef4; --sub:#9aa8b6; --line:#26313c;
+  --brand:#0f2136; --brand2:#5d9bd0; --accent:#e6b04a; --pill:#1e2831; --pill-ink:#b8c6d4;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-size:16px;line-height:1.72;
+ font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+ -webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:0 14px 96px}
+header.top{color:#fff;background:linear-gradient(155deg,#0d2544,#12305c 45%,#22557f 80%,#2f6f97);
+ padding:calc(env(safe-area-inset-top) + 16px) 16px 16px}
+.hd-in{max-width:720px;margin:0 auto}
+.kicker{font-size:11px;letter-spacing:.18em;color:#a9c8e4;margin-bottom:6px}
+h1{font-size:21px;margin:0 0 6px;font-weight:700}
+h1 small{display:block;font-size:12px;font-weight:400;color:#c7dcee;margin-top:4px}
+.hd-meta{display:flex;gap:8px;flex-wrap:wrap;font-size:12px;color:#d7e6f4}
+.hd-meta span{background:rgba(255,255,255,.12);padding:2px 8px;border-radius:99px}
+.sticky{position:sticky;top:0;z-index:9;background:var(--bg);padding:10px 0 8px;border-bottom:1px solid var(--line)}
+.pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.pills::-webkit-scrollbar{display:none}
+.pill{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--pill-ink);
+ border-radius:99px;padding:7px 14px;font-size:13.5px;font-family:inherit}
+.pill.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.sbox{display:flex;gap:8px;margin-top:8px}
+.sbox input{flex:1;min-width:0;border:1px solid var(--line);background:var(--card);color:var(--ink);
+ border-radius:12px;padding:9px 12px;font-size:14px;font-family:inherit}
+.sbox button{border:1px solid var(--line);background:var(--card);color:var(--pill-ink);border-radius:12px;padding:0 12px;font-size:13px;font-family:inherit}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);
+ padding:14px 16px;margin-top:12px}
+.dmeta{display:flex;flex-direction:column;gap:2px;padding-bottom:10px;border-bottom:1px dashed var(--line);margin-bottom:6px}
+.dmeta b{font-size:15px} .dmeta span{font-size:12.5px;color:var(--sub)}
+.dbody h2{font-size:18px;margin:16px 0 4px}
+.dbody h3{font-size:15.5px;margin:18px 0 6px;padding-left:9px;border-left:3px solid var(--accent)}
+.dbody h4{font-size:14px;margin:14px 0 4px;color:var(--brand2)}
+.dbody p{margin:6px 0;font-size:14.5px}
+.dbody blockquote{margin:6px 0 6px 2px;padding:6px 10px;border-left:3px solid var(--line);
+ background:var(--pill);border-radius:0 8px 8px 0;font-size:13.5px;color:var(--sub)}
+.dbody ul,.dbody ol{margin:6px 0;padding-left:22px}
+.dbody li{font-size:14.5px;margin:3px 0}
+.dbody b{color:var(--brand2)}
+html[data-theme="dark"] .dbody b{color:var(--accent)}
+.dbody code,.mono{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;background:var(--pill);padding:1px 5px;border-radius:5px}
+.dbody hr{border:0;border-top:1px dashed var(--line);margin:14px 0}
+.dnote{margin-top:14px;padding-top:10px;border-top:1px dashed var(--line);font-size:12px;color:var(--sub)}
+.dnote a{color:var(--brand2)}
+.empty{text-align:center;color:var(--sub);font-size:14px;padding:26px 0}
+.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:space-around;
+ background:var(--card);border-top:1px solid var(--line);padding:6px 0 calc(env(safe-area-inset-bottom) + 6px)}
+.bottombar a{flex:1;text-align:center;text-decoration:none;color:var(--sub);font-size:11px;display:flex;
+ flex-direction:column;align-items:center;gap:2px}
+.bottombar a i{font-style:normal;font-size:17px}
+.bottombar a.on{color:var(--brand2);font-weight:600}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="hd-in">
+    <div class="kicker">聽記原稿 · AI 紀要</div>
+    <h1>雄商 12/19 演出<small>釘釘 AI 聽記原文 · 兩篇 · 未經改寫</small></h1>
+    <div class="hd-meta"><span>① 68 分 19 秒</span><span>② 39 分 03 秒</span><span>2026-12-01 錄</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="sticky">
+    <div class="pills" id="pills"><button class="pill on" data-go="a">① 學務處開會</button><button class="pill" data-go="b">② 實體場刊</button></div>
+    <div class="sbox"><input id="q" type="search" placeholder="在本篇紀要中搜尋（數字、器材、人名）"><button id="clr">清除</button></div>
+  </div>
+  
+<article class="doc" id="doc-a" data-key="a" hidden>
+  <div class="dmeta"><b>雄商學務處活動籌備</b><span>12/01 12:13–13:21 · 68 分 19 秒 · 9 議題</span></div>
+  <div class="dbody"><p class="src">活動籌備</p>
+<h2>雄商學務處活動籌備</h2>
+<blockquote>舞臺佈置與音響設備協調會議</blockquote>
+<p>【舞臺搭建】 【音響設備】 【彩排流程】</p>
+<p><b>議題數</b>: 9 | <b>聽記時長</b>: 1小時8分鐘</p>
+<hr>
+<ol>
+<li><b>舞臺帳篷佈置</b></li>
+</ol>
+<p>&gt; 確認帳篷尺寸、位置相對關係及舞臺中線對齊方式。</p>
+<ol>
+<li><b>音檔與效果器</b></li>
+</ol>
+<p>&gt; 討論音檔傳輸方式、播放人員安排及效果器聲卡連接細節。</p>
+<ol>
+<li><b>樂器設備架構</b></li>
+</ol>
+<p>&gt; 確認麥克風數量標籤、DI Box信號分軌架構及鼓組收音方式。</p>
+<ol>
+<li><b>音箱擺位調整</b></li>
+</ol>
+<p>&gt; 協調跳舞與樂器表演空間衝突，調整音箱與布幕擺放位置。</p>
+<ol>
+<li><b>換場時間規劃</b></li>
+</ol>
+<p>&gt; 分析樂器撤裝難點，預估換場時間，討論人力分工與流程。</p>
+<ol>
+<li><b>安裝日程確認</b></li>
+</ol>
+<p>&gt; 確定18日安裝舞臺與末端設備，19日彩排時間及電源需求。</p>
+<ol>
+<li><b>吉他與麥克風</b></li>
+</ol>
+<p>&gt; 討論木吉他與電吉他共用音箱方案，確認麥克風類型與數量。</p>
+<ol>
+<li><b>彩排流程優化</b></li>
+</ol>
+<p>&gt; 調整時間表，建議縮短彩排內容至副歌或特定Q點以提高效率。</p>
+<ol>
+<li><b>預訓練與總結</b></li>
+</ol>
+<p>&gt; 安排18日利用DI設備進行換場預訓練，確認最終時間與事項。</p>
+<hr>
+<h3>🔍 舞臺帳篷佈置</h3>
+<p>🕒 12:13 – 12:15</p>
+<blockquote>確認帳篷尺寸、位置相對關係及舞臺中線對齊方式。</blockquote>
+<blockquote>- 本段討論聚焦於舞臺帳篷的尺寸規格與擺放位置，確認帳篷高度應為<b>90公分</b>（三尺），並釐清帳篷相對於舞臺中線的對齊邏輯。</blockquote>
+<blockquote>- 針對帳篷排列可能產生的偏移問題，雙方協商以舞臺中線為基準進行調整，並預留空間給音控操作區。</blockquote>
+<h4>帳篷規格與尺寸確認</h4>
+<ol>
+<li><b>帳篷長寬與高度修正</b></li>
+</ol>
+<ul>
+<li>帳篷平面尺寸確認為<b>24乘15</b>（對應<b>720乘450</b>單位），但高度需從原先預估的30公分修正為<b>90公分</b>。</li>
+<li>修正原因是原數據誤解為三尺，實際換算後應為<b>90公分</b>，後續將補上正確數值。</li>
+</ul>
+<h4>帳篷位置與舞臺中線對齊</h4>
+<ol>
+<li><b>中線對齊與偏移風險</b></li>
+</ol>
+<ul>
+<li>若帳篷兩排並攏並緊貼樓梯搭建，整體結構的中線會發生偏移，無法與舞臺中線重合。</li>
+<li>建議方案是直接對著舞臺中線蓋並排的帳篷，以避免視覺或結構上的不對稱，具體距離可現場再抓。</li>
+</ul>
+<ol>
+<li><b>音控操作區預留</b></li>
+</ol>
+<ul>
+<li>考慮到可能需要多預留一個帳篷空間，用於放置操控音樂的設備與人員。</li>
+<li>該區域位於舞臺側邊，經確認後無衝突，後續將向老闆匯報此安排。</li>
+</ul>
+<h4>關鍵決策與共識</h4>
+<ol>
+<li><b>帳篷高度與對齊標準</b></li>
+</ol>
+<ul>
+<li>已確認：帳篷高度統一設定為<b>90公分</b>，並以舞臺中線為基準進行並排搭建，確保整體對稱性。</li>
+<li>同時預留側邊空間作為音控操作區，相關位置關係與比例尺經檢視後認為可行，後續將據此執行並向上級匯報。</li>
+</ul>
+<hr>
+<h3>🔍 音檔與效果器</h3>
+<p>🕒 12:15 – 12:20</p>
+<blockquote>討論音檔傳輸方式、播放人員安排及效果器聲卡連接細節。</blockquote>
+<blockquote>- 本段讨论围绕活动音档传输、播放人员安排及效果器声卡连接细节展开。</blockquote>
+<blockquote>- 确认音档通过云端或 Line 传输，播放工作视人手情况由小帮手或发言人 1 负责。</blockquote>
+<blockquote>- 明确无线麦克风需串接效果器与声卡，并要求提供接口照片以确认 RCA 或三针等具体类型。</blockquote>
+<h4>音檔傳輸與播放安排</h4>
+<ol>
+<li><b>音檔傳輸方式</b></li>
+</ol>
+<ul>
+<li>音檔可透過<b>雲端硬碟</b>分享，或由學聯會會長 先傳一份備份，以便出現狀況時第一時間溝通。</li>
+<li>傳輸工具可使用 <b>Line</b> 或 <b>AirDrive</b>，確保雙方電腦均有檔案以利現場播放。</li>
+</ul>
+<ol>
+<li><b>播放人員分工</b></li>
+</ol>
+<ul>
+<li>播放工作視現場人手而定，若有多餘<b>小幫手</b>則由其操作電腦，否則由自帶電腦的陳浩瑋 負責。</li>
+<li>建議先確認團隊人力配置，再決定最終由誰執行播放任務。</li>
+</ul>
+<h4>效果器與聲卡連接細節</h4>
+<ol>
+<li><b>設備串接邏輯</b></li>
+</ol>
+<ul>
+<li>無線麥克風的<b>發射器</b>信號需進入控台接收器，再接入使用者的<b>聲卡</b>（介面卡）。</li>
+<li>聲卡輸出端通過<b>耳機孔</b>（3.5mm）連接至系統，實現效果器串接。</li>
+</ul>
+<ol>
+<li><b>接口確認要求</b></li>
+</ol>
+<ul>
+<li>為確認接口類型是 <b>RCA</b>、<b>源頭</b>還是<b>三針</b>，建議拍攝設備照片供技術人員檢視。</li>
+<li>所有器材注意事項將整理於<b>會議介紹</b>文件中，供後續執行參考。</li>
+</ul>
+<h4>關鍵決策與共識</h4>
+<ol>
+<li><b>音檔備份與傳輸協議</b></li>
+</ol>
+<ul>
+<li>雙方同意採用雲端硬碟或 Line 進行音檔傳輸，並確保本地電腦存有備份以應對突發狀況。</li>
+<li>此安排旨在保證播放穩定性，避免因單一傳輸渠道失敗影響活動進行。</li>
+</ul>
+<ol>
+<li><b>聲卡接口視覺確認</b></li>
+</ol>
+<ul>
+<li>針對效果器串接所需的聲卡接口類型，明確要求提供實物照片以準確辨識 RCA 或三針等規格。</li>
+<li>此舉旨在避免現場連接錯誤，確保無線麥克風信號能正確通過聲卡進入系統。</li>
+</ul>
+<hr>
+<h3>🔍 樂器設備架構</h3>
+<p>🕒 12:20 – 12:32</p>
+<blockquote>確認麥克風數量標籤、DI Box信號分軌架構及鼓組收音方式。</blockquote>
+<blockquote>- 本段讨论确认了演出器材的架构调整，核心目的是减轻末端负担并明确乐手与主办方的设备责任。</blockquote>
+<blockquote>- 关键决策包括：麦克风贴标签管理、乐器信号通过DI Box分轨（一路进系统、一路进乐手音箱）、鼓组采用简化收音方案（大鼓/军鼓独立，其他通鼓统一拾音）。</blockquote>
+<blockquote>- 明确了键盘、贝斯音箱等由主办方提供，鼓手需自备特定尺寸的镲片，线材需求仅增加少量连接线。</blockquote>
+<h4>麦克风配置与管理</h4>
+<ol>
+<li><b>无线麦克风数量确认为8支</b></li>
+</ol>
+<ul>
+<li>确认本次演出使用<b>8支</b>无线麦克风作为基本配置。</li>
+<li>分配逻辑为：<b>2支</b>给主持人，<b>2支</b>给来宾，剩余<b>4支</b>用于演唱环节。</li>
+</ul>
+<ol>
+<li><b>演唱人员与麦克风对应</b></li>
+</ol>
+<ul>
+<li>上海场最多<b>3位</b>主唱，其中接吻乐团为<b>2位</b>主唱，另有1位需自备签证（注：此处ASR可能误识，结合上下文指代某位特定歌手或设备）。</li>
+<li>尽管人数可能有变动，但麦克风预留仍按<b>4个</b>演唱通道准备，标签将标注为“唱歌一二三四”。</li>
+</ul>
+<ol>
+<li><b>实施标签化管理</b></li>
+</ol>
+<ul>
+<li>将在麦克风机身贴上标签，明确标注“主持一”、“主持二”、“来宾一”、“来宾二”及“唱歌一二三四”。</li>
+<li>此举旨在让使用者直观识别，避免拿错，并计划后续提供麦克风操作须知以规范使用。</li>
+</ul>
+<h4>乐器信号架构与DI Box应用</h4>
+<ol>
+<li><b>DI Box分轨架构说明</b></li>
+</ol>
+<ul>
+<li>所有乐器信号接入<b>DI Box</b>后分为两路输出：一路输出至主控系统，另一路连接孔输出至乐手个人音箱供其监听。</li>
+<li>乐手只需将乐器接入DI Box的输入端，无需关心后续分流，该架构适用于吉他、键盘等大部分乐器。</li>
+</ul>
+<ol>
+<li><b>提供架构说明图</b></li>
+</ol>
+<ul>
+<li>考虑到乐手可能不熟悉此架构，主办方将制作并提供一份设备使用说明图，详细展示DI Box的三个孔位（输入、系统输出、音箱连接）功能。</li>
+</ul>
+<h4>鼓组收音与设备分工</h4>
+<ol>
+<li><b>鼓组简化收音方案</b></li>
+</ol>
+<ul>
+<li>放弃对每一颗小鼓单独收音，改为统一收集。<b>大鼓</b>和<b>军鼓</b>各配一支麦克风独立收音。</li>
+<li>其余<b>4到6个</b>通鼓（Tom）将架高麦克风进行统一拾音，以简化现场布线与调试复杂度。</li>
+</ul>
+<ol>
+<li><b>镲片与键盘设备归属</b></li>
+</ol>
+<ul>
+<li><b>17寸</b>和<b>19寸</b>镲片由主办方提供，但缺少的<b>18寸</b>镲片需由鼓手从乐音社自行携带（属鼓手定制装备）。</li>
+<li><b>键盘</b>及其配套的<b>X型琴架</b>、<b>延音踏板</b>均由主办方从乐音社整套提供，乐手只需注意延音踏板的Output接口需连接至DI Box。</li>
+</ul>
+<ol>
+<li><b>贝斯与线材准备</b></li>
+</ol>
+<ul>
+<li>贝斯音箱由主办方提供专用型号。</li>
+<li>线材方面，仅需额外准备<b>8条</b>连接线（包括XLR线和6.3mm乐器线），整体线材需求增加不多，便于管理。</li>
+</ul>
+<h4>关键决策与共识</h4>
+<ol>
+<li><b>麦克风标签化与数量锁定</b></li>
+</ol>
+<ul>
+<li>已确认使用<b>8支</b>无线麦克风，并严格执行机身标签化管理（主持/来宾/演唱分类），以降低现场沟通成本。</li>
+</ul>
+<ol>
+<li><b>乐器信号统一经DI Box分轨</b></li>
+</ol>
+<ul>
+<li>已确认所有乐器（除鼓组外）信号均通过DI Box分为两路：一路进主控系统，一路进乐手监听音箱。主办方将提供图示说明以指导乐手正确连接。</li>
+</ul>
+<ol>
+<li><b>鼓组收音简化与设备分工</b></li>
+</ol>
+<ul>
+<li>已确认鼓组采用“大鼓/军鼓独立+通鼓统一拾音”的简化方案。设备分工上，主办方提供键盘全套、贝斯音箱及大部分镲片，鼓手需自备18寸镲片。</li>
+</ul>
+<h4>核心发言提炼</h4>
+<ol>
+<li><b>发言人 1（主办方技术负责人）</b></li>
+</ol>
+<ul>
+<li>强调设备改动的核心目的是<b>减轻末端负担</b>，并通过<b>DI Box分轨架构</b>实现信号的标准化管理。</li>
+<li>提出通过<b>贴标签</b>和<b>提供说明图</b>来解决乐手对设备架构不熟悉的问题，确保现场执行顺畅。</li>
+</ul>
+<blockquote>就是樂器進來到di box，然後分兩軌出去，一個到我的系統，一個到樂手的音響。然後架構大概每個都差不多。</blockquote>
+<blockquote>— 发言人 1</blockquote>
+<hr>
+<h3>🔍 音箱擺位調整</h3>
+<p>🕒 12:32 – 12:40</p>
+<blockquote>協調跳舞與樂器表演空間衝突，調整音箱與布幕擺放位置。</blockquote>
+<blockquote>- 本段讨论围绕舞台空间冲突展开，重点协调跳舞表演与乐器演奏的摆放位置及音箱布局。</blockquote>
+<blockquote>- 核心矛盾在于舞台后方空间被布幕和乐器占用，导致跳舞区域受限；解决方案涉及调整布幕架设方式及优化音响架构以降低负载。</blockquote>
+<blockquote>- 已确认：音箱不放置在舞台上，而是置于舞台前方或侧面，并通过增加低音单元将单颗喇叭负载从 <b>80%</b> 降至 <b>60%</b> 以避免故障。</blockquote>
+<h4>舞台空间与布幕架设协调</h4>
+<p><b>原方案：布幕架在舞台后方地面</b></p>
+<ul>
+<li>布幕会先吃掉后面 <b>三十公分</b> 的空间，若加上乐器摆放，舞台后方空间将被占用近一半。</li>
+<li>这种布局会导致走道变窄，且跳舞者与乐器表演者互相冲突，需决定先后顺序或调整位置。</li>
+</ul>
+<hr>
+<p><b>新方案：布幕架高或移出舞台区域</b></p>
+<ul>
+<li>建议将布幕架在舞台上面或架高，使用两支 <b>一米</b> 的结构支撑，以不占用舞台地面空间。</li>
+<li>此举能为跳舞留出更多空间，使五色跳效果更浓郁，但需与老板确认具体执行方式（猫字型或口字型）。</li>
+</ul>
+<ol>
+<li><b>跳舞与乐器表演冲突待决</b></li>
+</ol>
+<ul>
+<li>跳舞者与乐器表演者在舞台上存在空间冲突，需决定是先让跳舞者跳完再放乐器，还是调整乐器位置。</li>
+<li>目前倾向于尽量给舞台多出一点空间，以优化舞蹈视觉效果。</li>
+</ul>
+<h4>音响架构优化与摆位</h4>
+<ol>
+<li><b>音箱摆位调整至舞台外</b></li>
+</ol>
+<ul>
+<li>已确认音箱不放在舞台上面，而是放在舞台前面下面或夹在旁边，以避免占用表演空间。</li>
+<li>鼓组音箱、贝斯音箱等乐器音箱将集中在乐手后面，若移至舞台外需考虑Truss架结构及后方 <b>三十公分</b> 的空间占用。</li>
+</ul>
+<ol>
+<li><b>音响负载降低以防故障</b></li>
+</ol>
+<ul>
+<li>上一届因表演时音量负载达到 <b>80%</b> 导致故障，本次通过提升末端架构并增加总数量来降低单颗喇叭负担。</li>
+<li>理想目标是将每颗喇叭的负载降至 <b>60%</b>，同时在地面增加一颗 <b>二十寸</b> 的低音喇叭，专门处理 <b>二十赫兹到一百赫兹</b> 的低频部分以补平频谱。</li>
+</ul>
+<ol>
+<li><b>侧边喇叭避开榕树遮挡</b></li>
+</ol>
+<ul>
+<li>计划在舞台左右各放置三支喇叭，并在底下加一颗低音，但需研究如何摆放才不会被旁边的榕树挡到。</li>
+<li>舞台摆放优先于喇叭定位，具体位置可在舞台确定后用粉笔定位测试接收效果。</li>
+</ul>
+<h4>关键决策与共识</h4>
+<ol>
+<li><b>音箱不占用舞台空间</b></li>
+</ol>
+<ul>
+<li>明确音箱不放置在舞台上面，改为放在舞台前方下方或侧面，以确保舞台表演区域的最大化。</li>
+<li>乐器音箱与鼓组将集中在乐手后方或移至舞台外，具体结构需结合Truss架与布幕位置协调。</li>
+</ul>
+<ol>
+<li><b>音响系统负载优化方案</b></li>
+</ol>
+<ul>
+<li>为避免重演上一届 <b>80%</b> 负载导致的故障，本次通过增加喇叭数量和专用低音单元，将单颗喇叭负载目标降至 <b>60%</b>。</li>
+<li>地面新增的 <b>二十寸</b> 低音喇叭将专门负责 <b>二十赫兹到一百赫兹</b> 频段，以减轻全音喇叭负担并补平低频。</li>
+</ul>
+<ol>
+<li><b>布幕架设方式待确认</b></li>
+</ol>
+<ul>
+<li>关于布幕是架高（使用 <b>一米</b> 结构）还是采用猫字型/口字型布局，需进一步与老板商量确认。</li>
+<li>目标是尽量腾出舞台空间，使舞蹈表演效果更佳。</li>
+</ul>
+<h4>核心发言提炼</h4>
+<ol>
+<li><b>发言人 1</b></li>
+</ol>
+<ul>
+<li>提出通过增加终端架构和低音单元，将喇叭负载从 <b>80%</b> 降至 <b>60%</b> 的技术改进方案，以解决过往故障问题。</li>
+<li>强调舞台空间优先权，建议将布幕架高或使用外部结构以释放舞台地面空间，并需与老板确认具体形式。</li>
+</ul>
+<ol>
+<li><b>发言人 2</b></li>
+</ol>
+<ul>
+<li>明确要求音箱不要放在舞台上面，应置于舞台前方或侧面，以最大化舞台可用空间。</li>
+<li>关注跳舞表演的视觉效果，建议尽量多出空间以使五色跳效果更浓郁。</li>
+</ul>
+<blockquote>我做了修改就是說。我把我把總量我把總量加上去，然後我降低每一個每一個喇叭單顆的負載，我目前理想是可以可以降到百分之六十，每顆喇叭只要出百分之六十的力就可以達成我們之前我們之前的那個效果。</blockquote>
+<blockquote>— 发言人 1</blockquote>
+<h4>AI 洞察</h4>
+<ul>
+<li>技术升级策略从单纯增加音量转向优化负载分配，通过专用低音单元处理 <b>20-100Hz</b> 频段，有效解决了以往因全频喇叭过载导致的 <b>80%</b> 负载故障风险。</li>
+<li>空间协调的核心矛盾在于静态设备（布幕、音箱）与动态表演（跳舞）的资源争夺，架高布幕虽能释放地面空间，但引入了额外的结构成本与决策流程（需老板确认）。</li>
+<li>环境因素（如榕树遮挡）对音响摆位构成实际约束，需在舞台定位后进行现场微调，体现了理论设计与现场执行的迭代关系。</li>
+</ul>
+<hr>
+<h3>🔍 換場時間規劃</h3>
+<p>🕒 12:40 – 12:50</p>
+<blockquote>分析樂器撤裝難點，預估換場時間，討論人力分工與流程。</blockquote>
+<blockquote>- 本段讨论聚焦于乐音社与吉他手表演的设备撤装流程、舞台监听布局及换场时间预估。</blockquote>
+<blockquote>- 核心难点在于乐器类表演与纯媒体播放（Media Delay）之间存在<b>15至20分钟</b>的长换档期，且鼓组拆解复杂，需至少<b>4人</b>协同作业才能压缩时间。</blockquote>
+<blockquote>- 已确认舞台硬件将于<b>18号</b>安装完毕，正式演出为<b>19号</b>，建议提前规划人力分工以应对紧凑的撤装需求。</blockquote>
+<h4>乐音社与吉他手设备配置</h4>
+<ol>
+<li><b>轨道与音箱分配方案</b></li>
+</ol>
+<ul>
+<li>乐音社预计使用<b>7个</b>轨道，包括贝斯、吉他等乐器；吉他手最多使用<b>2个</b>独立轨道专门给木吉他。</li>
+<li>虽然音箱和热音音响可以共用，但技术人员建议将木吉他轨道独立拉出，以确保音质清晰度和控制灵活性。</li>
+</ul>
+<ol>
+<li><b>舞台监听布局预设</b></li>
+</ol>
+<ul>
+<li>舞台前端设置<b>2颗</b>音箱供表演者监听，后排鼓手单独配置<b>1颗</b>监听，总计<b>3颗</b>监听音箱。</li>
+<li>默认站位模板为由右至左：贝斯、其他乐器、鼓在中间、吉他；若乐音社有特殊站位需求需尽早确认以便调整。</li>
+</ul>
+<h4>换场时间与撤装流程分析</h4>
+<ol>
+<li><b>换档期时长预估</b></li>
+</ol>
+<ul>
+<li>乐器类表演结束后进入纯媒体播放（Media Delay）环节，中间存在长达<b>20分钟</b>的空档，极限压缩也需<b>15分钟</b>。</li>
+<li>若要实现<b>5分钟</b>快速撤装，需<b>6名</b>经过预训练的人员各司其职，否则大部分工作将由技术人员独自处理，导致时间拉长。</li>
+</ul>
+<ol>
+<li><b>乐器与鼓组撤装步骤</b></li>
+</ol>
+<ul>
+<li>优先拔掉乐器与DI盒之间的输入线，共计约<b>12条</b>线，再将DI盒移至舞台后方，保留总线连接。</li>
+<li>鼓组结构散乱且体积大，需至少<b>4人</b>同时作业：一人抓两个把位，一人翻鼓，两人抬主体结构，右侧部件也需双手配合。</li>
+</ul>
+<h4>舞台搭建与测试时间表</h4>
+<ol>
+<li><b>硬件安装与正式演出时间</b></li>
+</ol>
+<ul>
+<li>舞台及Truss等大型硬件将于<b>18号</b>安装完毕，末端音响设备同步完成。</li>
+<li>正式演出定于<b>19号</b>，建议在正式测试前确认好撤装流程，因为第二个或第三个表演结束后即需开始撤场。</li>
+</ul>
+<h4>关键决策与共识</h4>
+<ol>
+<li><b>换场时间预留与人力要求</b></li>
+</ol>
+<ul>
+<li>已确认：乐器撤装需预留<b>15至20分钟</b>换档时间，若希望压缩至<b>5分钟</b>必须提前进行人员预训练并安排<b>6人</b>分工。</li>
+<li>鼓组拆解是耗时重点，必须安排至少<b>4人</b>协同处理不同部件，否则无法与其他乐器撤装同步完成。</li>
+</ul>
+<ol>
+<li><b>舞台硬件安装节点</b></li>
+</ol>
+<ul>
+<li>已确认：<b>18号</b>完成舞台主体、Truss架及末端音响设备的安装，为<b>19号</b>正式演出做好准备。</li>
+</ul>
+<hr>
+<h3>🔍 安裝日程確認</h3>
+<p>🕒 12:50 – 12:55</p>
+<blockquote>確定18日安裝舞臺與末端設備，19日彩排時間及電源需求。</blockquote>
+<blockquote>- 本段主要确认<b>18日</b>完成舞台、Trust架及末端音响等硬件安装，并协调活动中心后台接电事宜。</blockquote>
+<blockquote>- <b>19日</b>彩排预计<b>7点</b>到场，需预留约<b>30分钟</b>进行乐器架构搭建与接线。</blockquote>
+<blockquote>- 明确电源使用规范：乐器电源线与踏板为配套设备，原则上使用原厂配件；现场将拉设<b>4条</b>插座分别供前后台设备使用。</blockquote>
+<h4>18日硬件安装与场地协调</h4>
+<ol>
+<li><b>18日安装任务确认</b></li>
+</ol>
+<ul>
+<li><b>18日</b>将完成舞台、Trust架等大型硬件以及末端音响设备的安装工作。</li>
+<li>安装工作会提前进行，确保在正式活动日前全部就位。</li>
+</ul>
+<ol>
+<li><b>后台接电与门禁协调</b></li>
+</ol>
+<ul>
+<li>需协助开启活动中心的后台门，以便进行后台设备的接电工作。</li>
+<li>此项后勤支持对于后续设备调试至关重要，需提前安排人员配合。</li>
+</ul>
+<h4>19日彩排流程与时间规划</h4>
+<ol>
+<li><b>彩排到场与准备时间</b></li>
+</ol>
+<ul>
+<li>团队预计最早于<b>7点</b>到达现场，开始安装精密仪器及连接乐器线路。</li>
+<li>整套乐器架构搭建与接线至少需要<b>30至40分钟</b>，时间较为紧凑。</li>
+</ul>
+<ol>
+<li><b>乐器架构耗时差异</b></li>
+</ol>
+<ul>
+<li>乐器部分的接线与架构搭建是最耗时的环节，不同表演类型耗时不同。</li>
+<li>例如Mini类表演可能在<b>15分钟</b>内即可处理完毕，但整体架构仍需预留充足时间。</li>
+</ul>
+<h4>设备电源与线材规范</h4>
+<ol>
+<li><b>电源线与踏板配套要求</b></li>
+</ol>
+<ul>
+<li>键盘（KB）的电源线与踏板是配套提供的，原则上必须使用原厂附件。</li>
+<li>若原厂配件遗失，需紧急寻找同功率（同福特）的变压器作为应急方案。</li>
+</ul>
+<ol>
+<li><b>现场插座分配方案</b></li>
+</ol>
+<ul>
+<li>现场将拉设<b>4条</b>插座，其中一条专门供后台设备使用，另一条供前台设备使用。</li>
+<li>前台设备主要包括吉他手的效果器等，后台则涉及音箱及KB供电等较多设备。</li>
+</ul>
+<h4>关键决策与共识</h4>
+<ol>
+<li><b>18日安装与接电安排</b></li>
+</ol>
+<ul>
+<li>已确认：<b>18日</b>完成舞台、Trust架及末端音响安装，并需协调开启活动中心后台门进行接电。</li>
+<li>大型硬件与末端设备将在当日全部安装完毕，为次日彩排做好准备。</li>
+</ul>
+<ol>
+<li><b>19日彩排时间节点</b></li>
+</ol>
+<ul>
+<li>已确认：团队将于<b>19日7点</b>到场，预留<b>30-40分钟</b>进行精密仪器安装与乐器接线。</li>
+<li>鉴于乐器架构耗时较长，需严格把控时间以确保<b>8点</b>能顺利开始彩排。</li>
+</ul>
+<ol>
+<li><b>电源与线材使用规范</b></li>
+</ol>
+<ul>
+<li>已确认：优先使用KB原厂配套的电源线与踏板，现场拉设<b>4条</b>插座分供前后台。</li>
+<li>若遇配件遗失等紧急情况，再启动寻找同功率变压器的应急方案。</li>
+</ul>
+<hr>
+<h3>🔍 吉他與麥克風</h3>
+<p>🕒 12:55 – 13:03</p>
+<blockquote>討論木吉他與電吉他共用音箱方案，確認麥克風類型與數量。</blockquote>
+<blockquote>- 本段讨论吉他手与乐音团队的乐器接入方案，确认木吉他与电吉他共用音箱的操作流程。</blockquote>
+<blockquote>- 明确麦克风配置需求：乐音团队需<b>2支</b>长麦克风，木箱鼓使用<b>1支</b>有线麦克风，并规划了现场摆放位置与设备管理方式。</blockquote>
+<h4>吉他音箱共用与DI切换方案</h4>
+<ol>
+<li><b>木吉他与电吉他共用音箱操作</b></li>
+</ol>
+<ul>
+<li>为满足乐音团队使用电吉他音箱的需求，采用<b>DI切换</b>方案：在木吉他演奏环节，拔掉电吉他的DI线，换接木吉他的DI线进入音箱。</li>
+<li>此方式可单独控制木吉他音色以符合其定制化要求，待电吉他演奏时再换回原接线。</li>
+</ul>
+<h4>麦克风配置与设备管理</h4>
+<ol>
+<li><b>乐音团队麦克风需求</b></li>
+</ol>
+<ul>
+<li>乐音团队共需<b>2支</b>长麦克风，由发言人1提供，因其持有的多为适合舞台或讲台使用的长款麦克风。</li>
+<li>确认弹吉他的乐手不兼任演唱，故无需额外配备人声麦克风。</li>
+</ul>
+<ol>
+<li><b>木箱鼓麦克风配置</b></li>
+</ol>
+<ul>
+<li>为木箱鼓配置<b>1支</b>有线麦克风，优先使用有线设备以固定位置，将无线麦克风资源留给人声使用。</li>
+<li>该麦克风将与麦克风架捆绑，方便直接移动至木箱鼓后方进行收音。</li>
+</ul>
+<ol>
+<li><b>设备摆放与协助</b></li>
+</ol>
+<ul>
+<li>木箱鼓位于演奏者坐在椅子上时的右手边，需放置一高一低两个支架，目前缺少高的那个。</li>
+<li>乐音团队的麦克风只需在表演前放置一次，待两场表演结束后统一收回，无需频繁移动。</li>
+</ul>
+<h4>现场执行辅助工具</h4>
+<ol>
+<li><b>搬运与操作备忘录</b></li>
+</ol>
+<ul>
+<li>发言人1将制作一份包含图示的“懒人包”备忘录，列出搬运及操作时的具体步骤。</li>
+<li>通过打勾确认的方式帮助新手快速上手，减少因不熟悉原理而导致的操作遗漏。</li>
+</ul>
+<h4>关键决策与共识</h4>
+<ol>
+<li><b>吉他DI切换方案确认</b></li>
+</ol>
+<ul>
+<li>已确认：木吉他演奏时通过拔掉电吉他DI并换接木吉他DI的方式，共用同一音箱以满足音色定制需求。</li>
+<li>该方案能在不增加额外音箱设备的前提下，实现不同乐器音色的独立控制。</li>
+</ul>
+<ol>
+<li><b>麦克风类型与数量分配</b></li>
+</ol>
+<ul>
+<li>已确认：乐音团队使用<b>2支</b>长麦克风，木箱鼓使用<b>1支</b>有线麦克风。</li>
+<li>优先保留无线麦克风给人声使用，乐器收音尽量采用有线连接以确保稳定性。</li>
+</ul>
+<hr>
+<h3>🔍 彩排流程優化</h3>
+<p>🕒 13:03 – 13:14</p>
+<blockquote>調整時間表，建議縮短彩排內容至副歌或特定Q點以提高效率。</blockquote>
+<blockquote>- 本段討論聚焦於演出前的設備安裝、彩排流程優化及時間表調整。</blockquote>
+<blockquote>- 核心建議是將歌手彩排濃縮至<b>副歌</b>部分以檢測音量與氛圍，並提前確認各團體的<b>Q點</b>以壓縮換場時間。</blockquote>
+<blockquote>- 針對樂器類表演，最大時間消耗在於<b>安裝</b>與<b>排錯</b>，需預留備案如<b>骨傳導</b>拾音器以應對吉他接口故障。</blockquote>
+<h4>時間表調整與安裝安排</h4>
+<ol>
+<li><b>開始時間定為七點五十</b></li>
+</ol>
+<ul>
+<li>經討論，活動開始時間確定為<b>七點五十</b>。</li>
+<li>技術團隊爭取在<b>六點半</b>到達現場進行安裝，以確保設備調試時間充足。</li>
+</ul>
+<ol>
+<li><b>換場壓力集中在音箱安裝</b></li>
+</ol>
+<ul>
+<li>目前換場壓力最大的環節是音箱安裝，僅需上<b>兩個音箱</b>，整體壓力可控。</li>
+<li>安裝後需確認設備正常，此過程常遇到吉他接入系統後<b>無訊號</b>的問題，屬於高風險節點。</li>
+</ul>
+<h4>彩排效率優化策略</h4>
+<ol>
+<li><b>歌手彩排濃縮至副歌</b></li>
+</ol>
+<ul>
+<li>建議將演唱流程濃縮至只唱<b>副歌</b>，因為副歌音量最大、情緒氛圍最重，能反映整首歌狀況。</li>
+<li>只要處理好副歌，其他段落通常不會出現大問題，可大幅減少後續調整時間。</li>
+</ul>
+<ol>
+<li><b>提前確認舞蹈與樂團Q點</b></li>
+</ol>
+<ul>
+<li>針對舞蹈團體（如瑞祥），應提前詢問其需要踩點的具體<b>Q點</b>（如三分十秒、四分十五秒），而非全程跳完。</li>
+<li>若僅為確認站位，可播放音樂讓其試跳一次即可，無需完整表演，以此將時間壓下來。</li>
+<li>對於多團組成的表演（如行五），同樣需問清每一團的關鍵時間點，避免全長彩排。</li>
+</ul>
+<h4>樂器排錯與備案準備</h4>
+<ol>
+<li><b>排錯為主要時間消耗點</b></li>
+</ol>
+<ul>
+<li>樂器類表演的時間主要消耗在<b>安裝</b>與<b>排錯</b>兩個節點，實際彩排時間相對較短。</li>
+<li>常見問題是樂器接入後無聲音，需先判斷是系統問題還是樂器問題，通常使用有線麥克風檢查系統是否正常。</li>
+</ul>
+<ol>
+<li><b>準備骨傳導拾音器備案</b></li>
+</ol>
+<ul>
+<li>最常遇到的坑是吉他<b>拾音孔</b>壞掉，建議準備<b>骨傳導</b>拾音器作為備案，貼在吉他上收音。</li>
+<li>要求表演者在來之前確認拾音孔正常，若接口壞掉則切換至骨傳導方式。</li>
+</ul>
+<h4>關鍵決策與共識</h4>
+<ol>
+<li><b>彩排流程精簡化</b></li>
+</ol>
+<ul>
+<li>已確認：歌手彩排只唱<b>副歌</b>，舞蹈團體只踩關鍵<b>Q點</b>或試跳站位，不進行完整表演。</li>
+<li>此舉旨在解決換場時間緊迫問題，特別是針對極限時間可能達到<b>二十五分鐘</b>的情況，需嚴格控制各環節時長。</li>
+</ul>
+<ol>
+<li><b>技術備案與檢查要求</b></li>
+</ol>
+<ul>
+<li>已確認：技術團隊需準備<b>骨傳導</b>拾音器作為吉他故障備案，並在安裝階段優先排查系統訊號問題。</li>
+<li>要求表演者提前確認樂器接口正常，以减少現場排錯時間。</li>
+</ul>
+<ol>
+<li><b>會議記錄與後續提交</b></li>
+</ol>
+<ul>
+<li>待確認：發言人將整理會議記錄並提交給老闆，特別說明本次需讓<b>Home房子</b>離開舞臺的要求。</li>
+</ul>
+<hr>
+<h3>🔍 預訓練與總結</h3>
+<p>🕒 13:14 – 13:21</p>
+<blockquote>安排18日利用DI設備進行換場預訓練，確認最終時間與事項。</blockquote>
+<blockquote>- 本段討論聚焦於<b>18日</b>的換場預訓練安排，旨在通過提前演練熟悉流程以提升正式彩排效率。</blockquote>
+<blockquote>- 核心共識為利用不怕水潮的<b>DI設備</b>留置現場，並協調舞臺廠商於<b>18日早上9點至10點</b>間進場搭建。</blockquote>
+<blockquote>- 行動項包括確認喇叭提前放置以減輕次日負擔，以及將預訓練時間微調並記錄過程供後續AI分析使用。</blockquote>
+<h4>18日換場預訓練安排</h4>
+<ol>
+<li><b>預訓練時間定於18日早上9點</b></li>
+</ol>
+<ul>
+<li>為確保正式演出順利，提議在<b>18日</b>進行換場預訓練，讓團隊提前熟悉接線與擺位流程。</li>
+<li>經與舞臺廠商協調，預計廠商於<b>18日早上9點至10點</b>間抵達搭建，故將預訓練時間壓定在<b>早上9點</b>。</li>
+<li>此安排可讓團隊在放學前完成主要設備的初步設置，避免後續時間過於緊迫。</li>
+</ul>
+<ol>
+<li><b>DI設備留置與接線訓練</b></li>
+</ol>
+<ul>
+<li><b>DI設備</b>因具備防水防潮特性，可留置現場過夜，適合用於提前訓練。</li>
+<li>計劃將DI設備及兩條線路留給團隊，用於練習接線與擺位，雖外形可能與最終設備略有差異，但操作流程大同小異。</li>
+<li>通過提前跑一次流程，能有效提升熟練度，使第二次正式操作更為順暢且快速。</li>
+</ul>
+<ol>
+<li><b>喇叭與總線佈署策略</b></li>
+</ol>
+<ul>
+<li>為減輕次日工作負擔，計劃將<b>喇叭</b>等末端設備提前放置到位，這些設備同樣不怕吵濕且可過夜存放。</li>
+<li>前端控台設備則安排在<b>18日早上</b>再行放置，以確保安全與操作便利性。</li>
+<li>關於粗大的<b>總線</b>是否提前佈署，需進一步考慮其對分析線連接DI的影響，暫保留彈性。</li>
+</ul>
+<blockquote>提前演練一次會其實演的一支雖然有點累，但是會會比較熟悉，到時候彩排的時候就比較不會不知道做什麼。</blockquote>
+<blockquote>— 陳浩瑋</blockquote>
+<h4>後續調整與AI輔助</h4>
+<ol>
+<li><b>時間微調與記錄</b></li>
+</ol>
+<ul>
+<li>針對預訓練的具體時間點進行了微調，決定從<b>9點45分</b>開始採排並向上推移，預留<b>15分鐘</b>緩衝。</li>
+<li>負責人將重點記錄預訓練過程並拍攝下來，後續丟給<b>AI論社</b>進行分析，檢視能否直接生成標格或優化流程。</li>
+</ul>
+<ol>
+<li><b>人員公假與協作</b></li>
+</ol>
+<ul>
+<li>參與預訓練的人員若需請公假，建議申請<b>9點至10點</b>時段，以配合舞臺搭建進度。</li>
+<li>團隊成員將協助安裝Trust等設備，並確保在放學前完成主要的外部設備末端佈署。</li>
+</ul>
+<h4>關鍵決策與共識</h4>
+<ol>
+<li><b>18日預訓練時間與內容</b></li>
+</ol>
+<ul>
+<li>已確認：於<b>18日早上9點</b>進行換場預訓練，重點練習DI設備接線與擺位。</li>
+<li>討論認為提前演練雖增加當日負擔，但能顯著提升正式彩排的熟練度與效率，故決定實施。</li>
+<li>行動項：<b>陳浩瑋</b>負責協調舞臺廠商時間並留置DI設備，團隊成員需配合在9點至10點間到場協助。</li>
+</ul>
+<ol>
+<li><b>設備留置與佈署順序</b></li>
+</ol>
+<ul>
+<li>已確認：<b>喇叭</b>等末端設備可提前放置過夜，前端控台設備則於18日早上再行佈署。</li>
+<li>此策略旨在分散工作壓力，避免次日任務過於集中，同時利用設備防水特性確保安全。</li>
+</ul>
+<ol>
+<li><b>過程記錄與AI分析</b></li>
+</ol>
+<ul>
+<li>已確認：預訓練過程將被拍攝記錄，並提交至<b>AI論社</b>進行分析，以評估自動化標格生成的可行性。</li>
+<li>此舉旨在探索技術輔助手段，優化未來的場地設置與流程管理效率。</li>
+</ul>
+<hr>
+<p class="src">内容由 钉钉AI听记 生成</p></div>
+  <div class="dnote">原文照錄，未改一字；簡繁混用為聽記原樣。整合版見〈<a href="./briefing.html">會前資料</a>〉。</div>
+</article>
+<article class="doc" id="doc-b" data-key="b" hidden>
+  <div class="dmeta"><b>雄商實地場勘紀要</b><span>12/01 13:24–14:03 · 39 分 03 秒 · 4 議題</span></div>
+  <div class="dbody"><p class="src">現場勘查</p>
+<h2>雄商實地場勘紀要</h2>
+<blockquote>舞台搭建與設備佈局確認</blockquote>
+<p>【場地規劃】 【舞台搭建】 【設備佈局】</p>
+<p><b>議題數</b>: 4 | <b>聽記時長</b>: 39分鐘</p>
+<hr>
+<ol>
+<li><b>舞台尺寸確認</b></li>
+</ol>
+<p>&gt; 確認舞台邊緣凸出距離、橫架結構及預留通道寬度，標記舞台中線。</p>
+<ol>
+<li><b>舞台定位與帳篷</b></li>
+</ol>
+<p>&gt; 完成舞台四角標記，確定前方預留空間及帳篷並排寬度與位置。</p>
+<ol>
+<li><b>音響與動線規劃</b></li>
+</ol>
+<p>&gt; 規劃喇叭擺放位置及間距，確認工作人員通道及帳篷動線無衝突。</p>
+<ol>
+<li><b>後勤與後續事項</b></li>
+</ol>
+<p>&gt; 確認報到處設置、桌椅數量，約定後續透過LINE溝通細節並整理紀錄。</p>
+<hr>
+<h3>🔍 舞台尺寸確認</h3>
+<p>🕒 13:24 – 13:32</p>
+<blockquote>確認舞台邊緣凸出距離、橫架結構及預留通道寬度，標記舞台中線。</blockquote>
+<blockquote>- 确认舞台边缘向外凸出 <b>90公分</b>，并标记舞台中心线及四角位置。</blockquote>
+<blockquote>- 通道宽度经讨论由预留 <b>2米</b> 调整为 <b>1米</b>，实际净通行宽度约 <b>1.5米</b>（扣除横架占用）。</blockquote>
+<blockquote>- 明确舞台底部结构为铁板基座加横架支撑，横架位于中间，铁板可踩踏通行。</blockquote>
+<h4>舞台尺寸与布局确认</h4>
+<ol>
+<li><b>边缘凸出与基准点</b></li>
+</ol>
+<ul>
+<li><b>发言人1</b> 决定舞台边缘先向外凸出 <b>90公分</b> 作为基准。</li>
+<li>随后从该基准点拉出 <b>720</b> 的尺寸进行确认，并最终确定舞台整体范围。</li>
+</ul>
+<ol>
+<li><b>通道宽度调整</b></li>
+</ol>
+<ul>
+<li>最初计划预留 <b>2米</b> 宽的通道，但 <b>发言人1</b> 指出 <b>2米</b> 实际上较窄。</li>
+<li>考虑到舞台底部横架结构会占用约 <b>30公分</b> 空间，若留 <b>2米</b> 则实际可走路区域仅剩 <b>1.5米</b>。</li>
+<li>经协商，最终决定将预留空间调整为 <b>1米</b>，<b>发言人2</b> 确认此宽度足够。</li>
+</ul>
+<ol>
+<li><b>底部结构说明</b></li>
+</ol>
+<ul>
+<li>舞台底部设有一块大铁板，约占 <b>4格瓷砖</b> 面积，该铁板可以踩踏经过。</li>
+<li>横架锁在铁板中间，呈塔状结构支撑柱子，柱子直接拔地而起撑起幕布。</li>
+<li>由于配件可能会凸出占用角度，实际搭建位置可能存在少量旷量。</li>
+</ul>
+<h4>中线标记与定位</h4>
+<ol>
+<li><b>中心线计算与标记</b></li>
+</ol>
+<ul>
+<li><b>发言人1</b> 计算 <b>720</b> 的一半为 <b>360</b>，并在相应位置贴上胶带作为舞台中线。</li>
+<li>随后拉出 <b>720</b> 的总宽度，并进一步标记舞台的四个角，尺寸确认为 <b>450</b>（原文口误修正或确认）。</li>
+</ul>
+<ol>
+<li><b>位置复核</b></li>
+</ol>
+<ul>
+<li><b>发言人1</b> 请对方后退确认中线位置是否准确，确认无误后进行后续标记。</li>
+<li>使用牢固且防潮的布胶进行标记，确保短时间内不会脱落。</li>
+</ul>
+<hr>
+<h3>🔍 舞台定位與帳篷</h3>
+<p>🕒 13:32 – 13:38</p>
+<blockquote>完成舞台四角標記，確定前方預留空間及帳篷並排寬度與位置。</blockquote>
+<blockquote>- 舞台四角已标记完成，中线确认，初步轮廓成型。</blockquote>
+<blockquote>- 前方预留空间经调整定为<b>4米</b>，以容纳约<b>4排</b>观众站位。</blockquote>
+<blockquote>- 帐篷区域确定并排布局，单顶规格为<b>18呎</b>宽，总宽度需预留<b>5.4米</b>。</blockquote>
+<h4>舞台定位与标记</h4>
+<ol>
+<li><b>四角与中线确认</b></li>
+</ol>
+<ul>
+<li><b>发言人 1</b>确认舞台中线及四个角的位置，并使用胶带进行标记固定。</li>
+<li>使用的布料胶带粘性牢固，且具备防潮特性，短时间内不易脱落。</li>
+<li>舞台的基本雏形由此确立，后续工作围绕此框架展开。</li>
+</ul>
+<h4>前方空间规划</h4>
+<ol>
+<li><b>预留距离调整</b></li>
+</ol>
+<ul>
+<li><b>发言人 1</b>最初计划预留<b>5米</b>前端空间，但随后认为略显宽裕。</li>
+<li>经考量康抚车（观众/工作人员）的站位需求，最终决定调整为<b>4米</b>。</li>
+<li><b>发言人 2</b>指出下方会有人员站立，<b>发言人 1</b>估算约可站<b>4排</b>，对应约<b>20人</b>的容量。</li>
+</ul>
+<h4>帐篷布局与尺寸</h4>
+<ol>
+<li><b>帐篷规格与排列</b></li>
+</ol>
+<ul>
+<li>确定使用<b>18呎</b>宽的帐篷，采用两顶并排的布局方式。</li>
+<li>计算得出总宽度为<b>5.4米</b>（18呎 x 2），需从侧面拉线定位。</li>
+<li>帐篷边缘呈现弧形收尾，<b>发言人 1</b>认为该形态在可接受范围内。</li>
+</ul>
+<ol>
+<li><b>深度与微调</b></li>
+</ol>
+<ul>
+<li>帐篷深度方向暂无严格限制，主要依据现有仪器位置进行简单定位。</li>
+<li><b>发言人 1</b>补充提到某处距离可能需要从<b>1米</b>调整至<b>2米</b>，需进一步确认。</li>
+</ul>
+<hr>
+<h3>🔍 音響與動線規劃</h3>
+<p>🕒 13:38 – 13:44</p>
+<blockquote>規劃喇叭擺放位置及間距，確認工作人員通道及帳篷動線無衝突。</blockquote>
+<blockquote>- 確認舞臺音響佈局，三顆喇叭並排預留<b>兩米</b>間距以確保精準度與工作人員通道寬敞。</blockquote>
+<blockquote>- 釐清帳篷與舞臺動線，保留<b>六米</b>空間容納工作桌與報到處，避免影響表演者上下臺及儀器擺放。</blockquote>
+<h4>音響設備擺放規劃</h4>
+<ol>
+<li><b>喇叭間距與定位</b></li>
+</ol>
+<ul>
+<li>為求測量精準，三顆喇叭並列時建議預留<b>兩米</b>的礦量（間距），雖一米至一米半亦可行，但兩米較為寬裕。</li>
+<li>喇叭底部配有三角架腳，擺放時需貼近標記位置，但刻意與舞臺保持一點距離，以免影響舞臺回收作業，必要時可用紅龍遮擋。</li>
+</ul>
+<ol>
+<li><b>空間適配調整</b></li>
+</ol>
+<ul>
+<li>考量現場空間有限，採取因地制宜策略，喇叭貼完後再檢視帳篷位置。</li>
+<li>確認帳篷規格應為<b>三米乘三米</b>的小型帳篷，並根據實際情況調整擺放位置。</li>
+</ul>
+<h4>人員動線與工作區配置</h4>
+<ol>
+<li><b>通道與上下臺動線</b></li>
+</ol>
+<ul>
+<li>預留的喇叭間距通道供工作人員行走，經評估不會過於狹窄。</li>
+<li>舞臺標勒處的動線設計允許表演者從指定區域上下臺，且不干擾主要走位。</li>
+</ul>
+<ol>
+<li><b>工作桌與報到處設置</b></li>
+</ol>
+<ul>
+<li>計劃並排兩張桌子，分別用於不同工作用途，旁邊另設一張工作人員專用桌。</li>
+<li>初步預估保留<b>六米</b>寬度，後經評估認為過寬，將根據桌子實際寬度調整，確保容納精密儀器與線材佈置。</li>
+<li>需準備兩張飾物桌與四張椅子，並設立報到處，精密儀器將放置於桌面上，線材佈於後方。</li>
+</ul>
+<hr>
+<h3>🔍 後勤與後續事項</h3>
+<p>🕒 13:44 – 13:55</p>
+<blockquote>確認報到處設置、桌椅數量，約定後續透過LINE溝通細節並整理紀錄。</blockquote>
+<blockquote>- 确认现场需设置<b>报到处</b>，并准备<b>2张饰物桌</b>与<b>4张椅子</b>供工作人员使用。</blockquote>
+<blockquote>- 报到处标识采用<b>拍照修图</b>方式制作，后续硬件摆放细节通过<b>LINE</b>沟通确认。</blockquote>
+<blockquote>- 负责人将整理<b>会议纪录</b>并与厂商对接流程，确保动线不受设备突出影响。</blockquote>
+<h4>现场物资与布置</h4>
+<ol>
+<li><b>桌椅配置需求</b></li>
+</ol>
+<ul>
+<li>工作人员区域需准备<b>2张饰物桌</b>和<b>4张椅子</b>，前端精密仪器将放置在旁边的桌子上。</li>
+<li>由于钩子长度限制（约<b>150</b>），实际可能只需<b>1张</b>桌子，具体以现场情况为准。</li>
+</ul>
+<ol>
+<li><b>报到处标识方案</b></li>
+</ol>
+<ul>
+<li>建议直接拍摄现场照片，在图上修饰出“<b>报到处</b>”三个字，再发送给负责人员执行。</li>
+<li>此方式比口头描述更清楚，能避免理解偏差。</li>
+</ul>
+<h4>设备摆放与后续沟通</h4>
+<ol>
+<li><b>硬件设备安排</b></li>
+</ol>
+<ul>
+<li>带来的硬件设备包括<b>红龙</b>等，需自行规划摆放位置。</li>
+<li>部分输出设备可能会突出出来，但确认不影响整体<b>动线</b>。</li>
+</ul>
+<ol>
+<li><b>沟通与记录机制</b></li>
+</ol>
+<ul>
+<li>后续若有摆放想法或疑问，直接通过<b>LINE</b>询问即可。</li>
+<li>负责人将记录相关事项并与<b>大舞台厂商</b>沟通，回去后整理<b>会议纪录</b>及流程发给对方。</li>
+</ul>
+<hr>
+<p class="src">内容由 钉钉AI听记 生成</p></div>
+  <div class="dnote">原文照錄，未改一字；簡繁混用為聽記原樣。整合版見〈<a href="./briefing.html">會前資料</a>〉。</div>
+</article>
+  <div class="empty" id="empty" hidden>此篇無相符內容。</div>
+</div>
+
+<nav class="bottombar">
+  <a href="./index.html"><i>▤</i>索引</a>
+  <a href="./index.html#time"><i>◷</i>時序</a>
+  <a href="./handbook.html"><i>✦</i>手冊</a>
+  <a href="./handbook.html#stage"><i>▣</i>舞台</a>
+  <a href="./minutes.html" class="on"><i>▦</i>紀要</a>
+  <a href="./index.html#more"><i>⋯</i>更多</a>
+</nav>
+
+<script>
+const pills = document.getElementById("pills");
+const docs  = [...document.querySelectorAll(".doc")];
+const empty = document.getElementById("empty");
+const q     = document.getElementById("q");
+const KEY   = "xs-min-tab";
+
+function show(k){
+  docs.forEach(d => d.hidden = d.dataset.key !== k);
+  pills.querySelectorAll(".pill").forEach(b => b.classList.toggle("on", b.dataset.go === k));
+  localStorage.setItem(KEY, k);
+  empty.hidden = true;
+  window.scrollTo({top:0, behavior:"instant"});
+  filter();
+}
+pills.addEventListener("click", e => {
+  const b = e.target.closest(".pill"); if (b) show(b.dataset.go);
+});
+
+function filter(){
+  const s = q.value.trim().toLowerCase();
+  const cur = docs.find(d => !d.hidden) || docs[0];
+  const nodes = [...cur.querySelectorAll("h2,h3,h4,p,li,blockquote")];
+  nodes.forEach(n => n.style.background = "");
+  if(!s){ empty.hidden = true; return; }
+  let hit = 0;
+  nodes.forEach(n => {
+    if(n.textContent.toLowerCase().includes(s)){
+      hit++; n.style.background = "rgba(217,154,43,.18)";
+    }
+  });
+  empty.hidden = hit > 0;
+}
+q.addEventListener("input", filter);
+document.getElementById("clr").addEventListener("click", () => { q.value = ""; filter(); });
+
+const saved = localStorage.getItem(KEY);
+show(saved && docs.some(d => d.dataset.key === saved) ? saved : docs[0].dataset.key);
+</script>
+</body>
+</html>
