@@ -259,6 +259,14 @@ a.jump b{{color:var(--brand2)}}
       <p style="font-size:13.5px;margin:4px 0">監聽三顆：前緣左右各一（朝內）、鼓手腳下又一（朝鼓手）。<b>鼓手最易聽不見自己</b>，此顆不可省。</p>
       <div class="alert"><b>鼓後不留音箱</b>——凡圖上有音箱置於鼓組之後者，皆錯；回聲與低頻會糊成一團。</div>
     </div>
+    <div class="panel"><h2>DI 直通盒<em>兩面接法</em></h2>
+      <figure class="fig">
+        <a href="./di-state-card.png" target="_blank" rel="noopener"><img src="./di-state-card.png" alt="DI 直通盒狀態卡：甲面 OUTPUT——POWER 撥 ON、LIFT 撥 EARTH、XLR 出混音系統；乙面 INPUT——衰減 0dB、樂器入 INPUT、LINK 直通音箱、藍燈恆亮"></a>
+        <figcaption>甲面朝混音系統、乙面朝樂器與音箱。口徑：<b>撥桿所指即所選</b>——POWER 向下 ON、LIFT 向下 EARTH、衰減向上 0dB；<b>點圖可開原圖放大</b>。</figcaption>
+      </figure>
+      <p style="font-size:13.5px;margin:4px 0">一路進、二路出：樂器 → INPUT，LINK 直通音箱；另由 OUTPUT 出 XLR 平衡訊號至混音系統。</p>
+      <div class="alert"><b>三條鐵律</b>：POWER＝ON、LIFT＝EARTH、衰減＝0dB——二鈕撥定即不再動；換場、換琴皆不切 20dB；藍燈不亮先查 9V 電池與插頭。</div>
+    </div>
     <div class="panel" id="install"><h2>彩排換檔時間<em>15 分窗口 · 小幫手</em></h2>
       <div class="tl">
         <div class="ev"><div class="t">0–1 分</div><div class="c"><h4>清台定位</h4><p>爵士鼓置<b>最後正中、貼背板</b>，<b>鼓後不置音箱</b>；吉他一置<b>面對舞台之左</b>、吉他二置<b>面對舞台之右</b>；鋼琴置<b>最左</b>、低音貝斯置<b>最右</b>（皆以面向舞台為準）。舞台前緣左右各置監聽 1 顆；鼓手面向舞台<b>右側腳下另置監聽 1 顆</b>。</p></div></div>
