@@ -245,7 +245,14 @@ a.jump b{{color:var(--brand2)}}
   </section>
 
   <section class="view" data-v="stage" hidden>
-    <div class="note" style="margin:6px 0 12px">配置圖已併入〈彩排換檔時間・0–1 分清台定位〉（見「器材與麥」頁）；此頁留定位口訣、音箱與監聽。</div>
+    <div class="panel"><h2>舞台配置<em>定稿 v5</em></h2>
+      <figure class="fig">
+        <a href="./stage-plan.png" target="_blank" rel="noopener"><img src="./stage-plan.png" alt="雄商社展舞台配置圖：爵士鼓置背板正中，鋼琴居最左、低音吉他居最右，四台音箱分指樂手，前緣左右監聽朝內，鼓手腳下另置監聽"></a>
+        <figcaption>平面示意，非比例尺。鼓組面朝觀眾席、鼓手背對觀眾；下緣為觀眾席（↓ 方向）。定稿 v5；<b>點圖可開原圖放大</b>。</figcaption>
+      </figure>
+      <div class="note"><b>勿據圖量距</b>：舊稿 v3 圖上「8M／12M」為模型臆造，已廢；實際間距俟 12/19 現場以場地為準。</div>
+      <div class="note"><b>待決</b>：鼓組外框（似鼓台圍欄）是否去除，尚待老闆與音響公司定。</div>
+    </div>
     <div class="panel"><h2>七句話定位<em>照喊即可</em></h2>
       <div class="tw"><table class="narrow"><thead><tr><th>位置</th><th>放什麼 · 朝向</th></tr></thead><tbody>
         <tr><td>最後正中，貼背板</td><td>爵士鼓／鼓面朝觀眾席；<b>鼓後不置音箱</b></td></tr>
@@ -263,10 +270,18 @@ a.jump b{{color:var(--brand2)}}
       <p style="font-size:13.5px;margin:4px 0">監聽三顆：前緣左右各一（朝內）、鼓手腳下又一（朝鼓手）。<b>鼓手最易聽不見自己</b>，此顆不可省。</p>
       <div class="alert"><b>鼓後不留音箱</b>——凡圖上有音箱置於鼓組之後者，皆錯；回聲與低頻會糊成一團。</div>
     </div>
+    <div class="panel"><h2>換場步驟<em>樂器類 · 小幫手</em></h2>
+      <p style="font-size:13.5px;margin:4px 0">① 先拔樂器端 input（約 12 條）② DI 與音箱連接線拆離 ③ DI 移至舞台後，保留總線 ④ 鼓組至少 4 人：一人抓兩把位、一人翻鼓、兩人抬主體。</p>
+      <div class="note">要壓到 5 分，須 6 人預訓；否則按 15–20 分計。</div>
+    </div>
+    <div class="panel"><h2>鼓件拆分<em>八組・撤收反序</em></h2>
+      <p style="font-size:13.5px;margin:4px 0">撤收自 ⑧ 落地鼓起、至 ① 鼓椅止；鈸先卸、鼓後移。兩人一組、一人抓兩把位，鼓主體另需二人抬。</p>
+      <div class="drumfig">{{DRUM_PLAN}}</div>
+      <div class="drumfig">{{DRUM_ELEV}}</div>
+      <div class="note">銅鈸分屬：④ 17″、⑦ 19″ 暨鈸架由<b>廠商</b>隨器材帶；⑥ 18″ 由<b>學生自備</b>。餘鼓件由音響音控組布置，收工按此八組逆序撤。</div>
+    </div>
     <div class="panel"><h2>與換檔之呼應<em>0–1 分</em></h2>
       <p style="font-size:13.5px;margin:4px 0">清台定位一步即在於此：<b>先鼓、後琴、再吉他</b>，一台音箱對一位樂手，最後補前緣監聽。<a class="il" href="./handbook.html#install">小幫手彩排換檔 →</a></p>
-      <div class="note"><b>勿據圖量距</b>：舊稿 v3 圖上「8M／12M」為模型臆造，已廢；實際間距俟 12/19 現場以場地為準。</div>
-      <div class="note"><b>待決</b>：鼓組外框（似鼓台圍欄）是否去除，尚待老闆與音響公司定。</div>
     </div>
   </section>
 
@@ -276,22 +291,6 @@ a.jump b{{color:var(--brand2)}}
       <div class="alert"><b>換場超時</b>——20–50 秒內完成，做不到即回報總召；砍曲、併曲由總召一人宣布，其他人不對社團講。</div>
       <div class="alert"><b>布幕與空間</b>——已定採 <b>ㄇ 字型桁架</b>架高布幕，原「貓字／口字」二案作廢；布幕不落地，後方淨空。桁架進場先驗水平與腳座固定。</div>
       <div class="alert"><b>音檔斷</b>——雲端與 LINE 雙備份，現場電腦各存一份；斷則切備份，不重開整場。</div>
-    </div>
-    <div class="panel" id="teardown"><h2>換場步驟<em>樂器類 · 小幫手</em></h2>
-      <p style="font-size:13.5px;margin:4px 0">① 先拔樂器端 input（約 12 條）② DI 與音箱連接線拆離 ③ DI 移至舞台後，保留總線 ④ 鼓組至少 4 人：一人抓兩把位、一人翻鼓、兩人抬主體。</p>
-      <div class="note">要壓到 5 分，須 6 人預訓；否則按 15–20 分計。</div>
-
-<h3 style="font-size:15px;margin:18px 0 2px">舞台配置<em style="font-style:normal;font-size:12px;color:#9a9487;margin-left:6px">定稿 v5・撤收依此回位</em></h3>
-      <figure class="fig">
-        <a href="./stage-plan.png" target="_blank" rel="noopener"><img src="./stage-plan.png" alt="雄商社展舞台配置圖：爵士鼓置背板正中，鋼琴居最左、低音吉他居最右，四台音箱分指樂手，前緣左右監聽朝內，鼓手腳下另置監聽"></a>
-        <figcaption>平面示意，非比例尺。鼓組面朝觀眾席、鼓手背對觀眾；下緣為觀眾席（↓ 方向）。定稿 v5；<b>點圖可開原圖放大</b>。</figcaption>
-      </figure>
-
-      <h3 style="font-size:15px;margin:18px 0 2px">鼓件拆分<em style="font-style:normal;font-size:12px;color:#9a9487;margin-left:6px">八組・撤收反序</em></h3>
-      <p style="font-size:13.5px;margin:4px 0">撤收自 ⑧ 落地鼓起、至 ① 鼓椅止；鈸先卸、鼓後移。兩人一組、一人抓兩把位，鼓主體另需二人抬。</p>
-      <div class="drumfig">{{DRUM_PLAN}}</div>
-      <div class="drumfig">{{DRUM_ELEV}}</div>
-      <div class="note">銅鈸分屬：④ 17″、⑦ 19″ 暨鈸架由<b>廠商</b>隨器材帶；⑥ 18″ 由<b>學生自備</b>。餘鼓件由音響音控組布置，收工按此八組逆序撤。</div>
     </div>
   </section>
 
