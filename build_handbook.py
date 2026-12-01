@@ -337,7 +337,7 @@ if (hash && views.some(v => v.dataset.v === hash)) {{
   window.scrollTo({{top:0, behavior:"instant"}});
 }} else if (hash && goAnchor(hash)) {{
 }} else {{
-  show(views.some(v => v.dataset.v === first) ? first : "day");
+  show("day");
 }}
 
 /* 待決勾選 */
@@ -377,12 +377,87 @@ if(localStorage.getItem("xs-theme") === "dark") document.documentElement.dataset
 </html>
 '''
 
+# ── 舞台獨立成頁 ─────────────────────────────────────────────
+_i = TPL.index('  <section class="view" data-v="stage" hidden>')
+_j = TPL.index('  <section class="view" data-v="fix" hidden>')
+_stage_raw = TPL[_i:_j]
+TPL = TPL[:_i] + TPL[_j:]
+_stage_inner = _stage_raw.split("\n", 1)[1].rsplit("</section>", 1)[0].rstrip()
+
+TPL = TPL.replace('<button class="pill" data-go="stage">舞台</button>',
+                  '<a class="pill" href="./stage.html">舞台 ↗</a>')
+TPL = TPL.replace('./handbook.html#stage"', './stage.html"')
+TPL = TPL.replace('./handbook.html#teardown"', './stage.html#teardown"')
+
+TPL = TPL.replace("</style>", ".pills a.pill{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}\n</style>", 1)
+CSS = TPL[TPL.index("<style>"): TPL.index("</style>") + 8]
+
+_PILLS = ('<a class="pill" href="./handbook.html#day">今日節奏</a>'
+          '<a class="pill" href="./handbook.html#reh">彩排表</a>'
+          '<a class="pill" href="./handbook.html#show">正式節目</a>'
+          '<a class="pill" href="./handbook.html#eq">器材與麥</a>'
+          '<span class="pill on">舞台</span>'
+          '<a class="pill" href="./handbook.html#fix">應急</a>'
+          '<a class="pill" href="./handbook.html#todo">待決</a>')
+
+STAGE = """<!doctype html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12305c">
+<title>舞台配置與換檔 · 雄商社展 12/19</title>
+__CSS__
+<style>
+.pills a.pill{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+[id]{scroll-margin-top:74px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="hd-in">
+    <div class="kicker">舞台配置與換檔 · STAGE &amp; CHANGE-OVER</div>
+    <h1>舞台<small>配置定稿 v5 · 布樂器十五分 · 撤收四步</small></h1>
+    <div class="hd-meta"><span>鼓置正中貼背板</span><span>鼓後不置音箱</span><span>15 分窗口</span><span>撤收反序</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="sticky">
+    <div class="pills">__PILLS__</div>
+  </div>
+
+__INNER__
+</div>
+
+<nav class="bottombar">
+  <a href="./index.html"><i>▤</i>索引</a>
+  <a href="./index.html#time"><i>◷</i>時序</a>
+  <a href="./handbook.html"><i>✦</i>手冊</a>
+  <a href="./stage.html" class="on"><i>▣</i>舞台</a>
+  <a href="./minutes.html"><i>▦</i>紀要</a>
+  <a href="./index.html#more"><i>⋯</i>更多</a>
+</nav>
+
+<script>
+if(localStorage.getItem("xs-theme") === "dark") document.documentElement.dataset.theme = "dark";
+</script>
+</body>
+</html>
+"""
+STAGE = STAGE.replace("__CSS__", CSS).replace("__PILLS__", _PILLS).replace("__INNER__", _stage_inner)
+
 for _tag, _file in (("DRUM_PLAN", "drum-plan.svg"), ("DRUM_ELEV", "drum-elev.svg")):
     try:
         _svg = (OUT.parent / _file).read_text(encoding="utf-8")
     except FileNotFoundError:
         _svg = ""
+    for _t in ("TPL", "STAGE"):
+        pass
     TPL = TPL.replace("{{%s}}" % _tag, _svg).replace("{%s}" % _tag, _svg)
+    STAGE = STAGE.replace("{{%s}}" % _tag, _svg).replace("{%s}" % _tag, _svg)
 
 OUT.write_text(TPL, encoding="utf-8")
 print("wrote", OUT, len(TPL), "chars")
+(OUT.parent / "stage.html").write_text(STAGE, encoding="utf-8")
+print("wrote", OUT.parent / "stage.html", len(STAGE), "chars")
