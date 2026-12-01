@@ -161,13 +161,13 @@ textarea{
   padding-bottom:env(safe-area-inset-bottom);
   box-shadow:0 -6px 20px rgba(16,24,40,.06);
 }
-.tabbar button{
-  flex:1;height:56px;border:0;background:transparent;color:var(--sub);
+.tabbar button,.tabbar a{
+  flex:1;height:56px;border:0;background:transparent;color:var(--sub);text-decoration:none;
   font-size:11.5px;font-family:inherit;display:flex;flex-direction:column;align-items:center;gap:2px;padding-top:8px;
 }
-.tabbar button i{font-style:normal;font-size:18px;line-height:1}
-.tabbar button.on{color:var(--brand)}
-html[data-theme="dark"] .tabbar button.on{color:#7fb3e0}
+.tabbar button i,.tabbar a i{font-style:normal;font-size:18px;line-height:1}
+.tabbar button.on,.tabbar a.on{color:var(--brand2);font-weight:600}
+html[data-theme="dark"] .tabbar button.on,html[data-theme="dark"] .tabbar a.on{color:#7fb3e0}
 .hidden{display:none !important}
 .empty{text-align:center;color:var(--sub);font-size:14px;padding:36px 0}
 </style>
@@ -212,6 +212,7 @@ html[data-theme="dark"] .tabbar button.on{color:#7fb3e0}
 <nav class="tabbar" id="tabbar">
   <button data-v="index" class="on"><i>▤</i>索引</button>
   <button data-v="time"><i>◷</i>時序</button>
+  <a href="./briefing.html"><i>◈</i>會前</a>
   <button data-v="more"><i>⋯</i>更多</button>
 </nav>
 
@@ -485,6 +486,11 @@ document.getElementById("view-time").innerHTML =
 /* ---------- more ---------- */
 const moreEl = document.getElementById("view-more");
 moreEl.innerHTML = `
+  <a class="panel" href="./briefing.html" style="display:block;text-decoration:none;color:inherit">
+    <h2>會前資料（12/19 演出）</h2>
+    <p>兩場聽記整合：關鍵數字、兩日時程、聽記復取法、待決九條（可勾選）。<b style="color:var(--brand2)">前往 →</b></p>
+  </a>
+
   <div class="panel">
     <h2>本索引從何而來</h2>
     <p>依〈校慶社團成果展（廠商版）節目單 v1〉之集合、一簽、二簽、彩排與正式時段，以及各團器材需求反推崗位；崗位為架構草案，人名待補。</p>
@@ -575,6 +581,12 @@ window.addEventListener("scroll", ()=>{
 }, {passive:true});
 
 render();
+
+const h0 = (location.hash || "").replace("#","");
+if(h0 === "time" || h0 === "more"){
+  const b = document.querySelector(`#tabbar button[data-v="${h0}"]`);
+  if(b) b.click();
+}
 </script>
 </body>
 </html>

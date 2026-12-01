@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12305c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>會前資料 · 雄商社展 12/19 演出</title>
+<style>
+:root{
+  --bg:#f5f6f8; --card:#fff; --ink:#111820; --sub:#5a6672; --line:#e4e8ee;
+  --brand:#12305c; --brand2:#2a6a9e; --accent:#d99a2b; --ok:#1f8a5b; --warn:#b8452f;
+  --pill:#eef2f7; --pill-ink:#3b4a5c; --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
+}
+html[data-theme="dark"]{
+  --bg:#0d1218; --card:#161e27; --ink:#e9eef4; --sub:#9aa8b6; --line:#26313c;
+  --brand:#0f2136; --brand2:#1d3f66; --accent:#e6b04a; --ok:#3fae7d; --warn:#e07a5f;
+  --pill:#1e2831; --pill-ink:#b8c6d4; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:720px;margin:0 auto;padding:0 14px 96px}
+
+header.top{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(155deg,#0d2544 0%,#12305c 42%,#22557f 78%,#2f6f97 100%);
+  padding:calc(env(safe-area-inset-top) + 16px) 16px 18px;
+}
+header.top::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(120px 180px at 86% -20%,rgba(230,176,74,.32),transparent 70%),
+    radial-gradient(180px 140px at 4% 110%,rgba(120,200,255,.20),transparent 70%);
+}
+.hd-in{max-width:720px;margin:0 auto;position:relative;z-index:1}
+.kicker{font-size:12px;letter-spacing:.14em;color:#a9c6e4}
+h1{margin:6px 0 2px;font-size:clamp(21px,6.4vw,27px);line-height:1.28}
+h1 small{display:block;font-size:13px;font-weight:500;letter-spacing:.08em;color:#cfe0ef;margin-top:6px}
+.hd-meta{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:12px;font-size:13px;color:#d7e5f2}
+.hd-meta b{font-weight:600;color:#fff}
+.tbtn{
+  position:absolute;top:calc(env(safe-area-inset-top) + 10px);right:12px;z-index:3;
+  width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.10);color:#fff;font-size:17px;line-height:1;
+}
+
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px;margin:12px 0;box-shadow:var(--shadow)}
+.panel h2{margin:0 0 10px;font-size:15.5px;display:flex;align-items:center;gap:8px}
+.panel h2 em{font-style:normal;font-size:11.5px;font-weight:500;color:var(--sub);background:var(--pill);border-radius:99px;padding:2px 8px}
+.panel p{margin:6px 0;font-size:13.8px;color:var(--sub)}
+.lead{font-size:14.5px;color:var(--ink);line-height:1.75}
+
+.kv{display:grid;grid-template-columns:auto 1fr;gap:0;margin:0;font-size:13.8px}
+.kv dt{padding:8px 10px 8px 0;color:var(--sub);border-top:1px solid var(--line);white-space:nowrap}
+.kv dd{margin:0;padding:8px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.kv dt:first-of-type,.kv dd:nth-of-type(1){border-top:0}
+
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chips span{font-size:12px;background:var(--pill);color:var(--pill-ink);border-radius:7px;padding:4px 8px}
+
+.tl{position:relative;padding-left:20px;margin:0}
+.tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.ev{position:relative;margin:0 0 12px}
+.ev::before{content:"";position:absolute;left:-19px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--brand2);border:2px solid var(--card)}
+.ev .t{font-size:12.5px;color:var(--brand2);font-weight:700;letter-spacing:.04em}
+.ev h3{margin:1px 0 3px;font-size:15px}
+.ev p{margin:0;font-size:13.4px;color:var(--sub)}
+.daytag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--brand);border-radius:7px;padding:3px 9px;margin:14px 0 10px}
+.daytag.first{margin-top:0}
+
+table{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed}
+th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere;word-break:break-word}
+th{color:var(--sub);font-weight:600;font-size:12px;border-top:0}
+.tw th:last-child,.tw td:last-child{width:84px}
+td.mono{font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.45;color:var(--sub)}
+
+.todo{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line)}
+.todo:first-of-type{border-top:0}
+.todo input{
+  appearance:none;-webkit-appearance:none;flex:0 0 22px;width:22px;height:22px;margin:2px 0 0;
+  border:2px solid var(--line);border-radius:7px;background:var(--card);position:relative;
+}
+.todo input:checked{background:var(--ok);border-color:var(--ok)}
+.todo input:checked::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(42deg)}
+.todo.done .tx{color:var(--sub);text-decoration:line-through}
+.todo .tx{font-size:14px;line-height:1.6}
+.todo .tag{display:inline-block;font-size:11px;color:var(--warn);border:1px solid rgba(184,69,47,.35);border-radius:99px;padding:0 7px;margin-left:6px;vertical-align:1px}
+.prog{font-size:12.5px;color:var(--sub);margin-bottom:6px}
+
+.copy{
+  border:1px solid var(--line);background:var(--pill);color:var(--pill-ink);
+  border-radius:8px;font-size:11.5px;padding:4px 8px;font-family:inherit;margin-top:4px;
+}
+.note{font-size:12.5px;color:var(--sub);line-height:1.6;margin-top:8px}
+
+.bottombar{
+  position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;
+  background:var(--card);border-top:1px solid var(--line);
+  padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -6px 20px rgba(16,24,40,.06);
+}
+.bottombar a{
+  flex:1;height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  color:var(--sub);font-size:11.5px;text-decoration:none;
+}
+.bottombar a.on{color:var(--brand2);font-weight:600}
+html[data-theme="dark"] .bottombar a.on{color:#7fb3e0}
+.bottombar i{font-style:normal;font-size:18px;line-height:1}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <button class="tbtn" id="themeBtn" aria-label="切換明暗">☾</button>
+  <div class="hd-in">
+    <div class="kicker">會前資料 · BRIEFING</div>
+    <h1>雄商社展 12/19 演出<small>兩場聽記整合 · 2026-12-01 v1</small></h1>
+    <div class="hd-meta">
+      <span>12/18 預訓 <b>09:00</b></span>
+      <span>12/19 進場 <b>06:30</b></span>
+      <span>開排 <b>07:50</b></span>
+      <span>待決 <b>9 條</b></span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="panel">
+    <h2>一句話</h2>
+    <p class="lead">雄商 12/19 演出之兩場釘釘聽記已取齊（音檔＋紀要＋AI 分析），並整合為一編；尚餘待決九條待現場收斂。</p>
+  </div>
+
+  <div class="panel">
+    <h2>關鍵數字<em>已定</em></h2>
+    <dl class="kv">
+      <dt>舞台</dt><dd>720 × 450 cm</dd>
+      <dt>邊緣外凸</dt><dd>90 cm</dd>
+      <dt>後通道</dt><dd>2 m → 1 m（淨 1.5 m）</dd>
+      <dt>前區</dt><dd>5 m → 4 m（約 20 人）</dd>
+      <dt>帳篷</dt><dd>18 呎 × 2 ＝ 5.4 m</dd>
+      <dt>帳篷高</dt><dd>90 cm（原誤記 30 cm，已改）</dd>
+      <dt>喇叭</dt><dd>3 支，間距 2 m</dd>
+      <dt>無線麥</dt><dd>8 支：主持 1/2・來賓 1/2・唱歌 1–4</dd>
+      <dt>舞台監聽</dt><dd>3 顆</dd>
+      <dt>低音</dt><dd>20 吋，補 20–100 Hz</dd>
+      <dt>負載</dt><dd>單顆 80% → 60%</dd>
+      <dt>報到區</dt><dd>6 m（待收斂）</dd>
+      <dt>飾物桌</dt><dd>2 桌＋4 椅</dd>
+    </dl>
+    <div class="note">數字以本表為對外口徑；帳篷高度對外文件一律寫 90 cm。</div>
+  </div>
+
+  <div class="panel">
+    <h2>時程<em>兩日</em></h2>
+    <div class="daytag first">12/18（五）</div>
+    <div class="tl">
+      <div class="ev"><div class="t">09:00</div><h3>換場預訓</h3><p>DI 留置；換場走位與口令預演。</p></div>
+      <div class="ev"><div class="t">09:00–10:00</div><h3>舞台廠商到場</h3><p>09–10 時段進場。</p></div>
+      <div class="ev"><div class="t">接續</div><h3>裝台＋接電</h3><p>需開後台門；總線佈署是否提前，待決。</p></div>
+    </div>
+
+    <div class="daytag">12/19（六）</div>
+    <div class="tl">
+      <div class="ev"><div class="t">06:30</div><h3>進場</h3><p>工作人員到位、器材下貨。</p></div>
+      <div class="ev"><div class="t">07:50</div><h3>開排</h3><p>依彩排序走排。</p></div>
+      <div class="ev"><div class="t">約 09:25</div><h3>收</h3><p>彩排收束，轉正式演出整備。</p></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>聽記識別<em>復取用</em></h2>
+    <table class="tw">
+      <thead><tr><th>場次</th><th>時間</th></tr></thead>
+      <tbody>
+        <tr><td>學務處開會<br><span class="mono">76327569643535363931393536325f373130303936343039305f32</span><br><button class="copy" data-c="76327569643535363931393536325f373130303936343039305f32">複製 ID</button></td><td>12-01<br>12:13–13:21</td></tr>
+        <tr><td>實體場刊<br><span class="mono">76327569643535363837333733365f373130303936343039305f32</span><br><button class="copy" data-c="76327569643535363837333733365f373130303936343039305f32">複製 ID</button></td><td>12-01<br>13:24–14:03</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:10px">復取：<code>dws minutes get {info|summary|transcription|audio} --id &lt;taskUuid&gt;</code>；逐字稿分頁用 <code>--cursor</code>（nextToken 在 result 內）。<em>此 CLI 版本無 <code>+search</code>／<code>+export-pack</code>。</em></p>
+  </div>
+
+  <div class="panel">
+    <h2>待決九條<em>現場收斂</em></h2>
+    <div class="prog" id="prog">已決 0 / 9</div>
+
+    <label class="todo"><input type="checkbox" data-k="t1"><span class="tx">布幕架高：貓字或口字，老闆未決<span class="tag">未決</span></span></label>
+    <label class="todo"><input type="checkbox" data-k="t2"><span class="tx">換場需 6 人，現僅 2–3 小幫手<span class="tag">缺人</span></span></label>
+    <label class="todo"><input type="checkbox" data-k="t3"><span class="tx">18 吋銅鈸鼓手自備，未回覆</span></label>
+    <label class="todo"><input type="checkbox" data-k="t4"><span class="tx">音檔傳輸／播放由誰負責</span></label>
+    <label class="todo"><input type="checkbox" data-k="t5"><span class="tx">後台門開啟與管制</span></label>
+    <label class="todo"><input type="checkbox" data-k="t6"><span class="tx">吉他拾音孔未逐把確認（骨傳導為備案）</span></label>
+    <label class="todo"><input type="checkbox" data-k="t7"><span class="tx">榕樹遮擋之擺位調整</span></label>
+    <label class="todo"><input type="checkbox" data-k="t8"><span class="tx">帳篷高度對外文件一律用 90 cm</span></label>
+    <label class="todo"><input type="checkbox" data-k="t9"><span class="tx">總線是否提前佈署</span></label>
+  </div>
+
+  <div class="panel">
+    <h2>AI 誤識已改<em>口徑校正</em></h2>
+    <table>
+      <thead><tr><th>誤</th><th>正</th></tr></thead>
+      <tbody>
+        <tr><td>上海場</td><td>台上</td></tr>
+        <tr><td>康撫車</td><td>觀眾</td></tr>
+        <tr><td>Home 房子</td><td>後台空間</td></tr>
+        <tr><td>AI 論社</td><td>語意不明，列待核未改</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="panel">
+    <h2>產物<em>本機</em></h2>
+    <p style="font-family:ui-monospace,Menlo,monospace;font-size:12px;word-break:break-all;color:var(--sub)">~/DoubaoWork/chats/2026-12-01/new-chat-20/高雄商業學校聽記/</p>
+    <div class="chips">
+      <span>整合紀要 md</span><span>學務處開會 mp3 63MB/68:19</span><span>實體場刊 mp3 36MB/39:03</span><span>逐字稿（帶時間碼）</span><span>summary／todos／keywords JSON</span>
+    </div>
+    <div class="note">主交付：〈雄商12-19演出_兩場聽記整合紀要.md〉，含速覽、數字總表、音響架構、時程分工、待決風險、行動清單。</div>
+  </div>
+
+  <div class="panel">
+    <h2>用法</h2>
+    <p>本頁為會前共識版：數字照抄，待決照勾。勾選存於本機瀏覽器，現場收斂後回報總召即可。</p>
+    <div class="note">來源：〈交接｜雄商社展－高雄商業學校聽記整理（2026-12-01 v1）〉；有疑處保留原文，未擅自補寫。</div>
+  </div>
+</div>
+
+<nav class="bottombar">
+  <a href="./index.html"><i>▤</i>索引</a>
+  <a href="./index.html#time"><i>◷</i>時序</a>
+  <a href="./briefing.html" class="on"><i>◈</i>會前</a>
+  <a href="./index.html#more"><i>⋯</i>更多</a>
+</nav>
+
+<script>
+/* theme */
+const themeBtn = document.getElementById("themeBtn");
+const applyTheme = t => {
+  document.documentElement.dataset.theme = t;
+  themeBtn.textContent = t === "dark" ? "☀" : "☾";
+  try{ localStorage.setItem("xscrew.theme", t); }catch(e){}
+};
+applyTheme(localStorage.getItem("xscrew.theme") || "light");
+themeBtn.addEventListener("click", ()=>{
+  applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+});
+
+/* copy */
+document.querySelectorAll(".copy").forEach(b=>{
+  b.addEventListener("click", async ()=>{
+    const txt = b.dataset.c;
+    const old = b.textContent;
+    try{
+      await navigator.clipboard.writeText(txt);
+      b.textContent = "已複製";
+    }catch(e){
+      const ta = document.createElement("textarea");
+      ta.value = txt; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); b.textContent = "已複製"; }catch(_){ b.textContent = "長按選取"; }
+      ta.remove();
+    }
+    setTimeout(()=>{ b.textContent = old; }, 1400);
+  });
+});
+
+/* todos */
+const TKEY = "xsbrief.todo.v1";
+let tstate = {};
+try{ tstate = JSON.parse(localStorage.getItem(TKEY) || "{}") || {}; }catch(e){ tstate = {}; }
+const boxes = Array.from(document.querySelectorAll(".todo input"));
+function paint(){
+  boxes.forEach(b=>{
+    b.checked = !!tstate[b.dataset.k];
+    b.closest(".todo").classList.toggle("done", b.checked);
+  });
+  const n = boxes.filter(b=>b.checked).length;
+  const p = document.getElementById("prog");
+  p.textContent = `已決 ${n} / ${boxes.length}` + (n===boxes.length ? " · 全數收斂" : "");
+}
+boxes.forEach(b=>{
+  b.addEventListener("change", ()=>{
+    tstate[b.dataset.k] = b.checked;
+    try{ localStorage.setItem(TKEY, JSON.stringify(tstate)); }catch(e){}
+    paint();
+  });
+});
+paint();
+</script>
+</body>
+</html>
