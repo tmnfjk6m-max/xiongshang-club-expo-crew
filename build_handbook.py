@@ -150,6 +150,8 @@ html[data-theme="dark"] a.il{{color:var(--accent)}}
 .bottombar a i{{font-style:normal;font-size:17px}} .bottombar a.on{{color:var(--brand2);font-weight:600}}
 a.jump{{display:block;text-decoration:none;color:inherit}}
 a.jump b{{color:var(--brand2)}}
+.dl{{display:inline-flex;align-items:center;gap:6px;margin:10px 8px 2px 0;padding:7px 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--brand2);text-decoration:none;font-size:12.5px;font-weight:600}}
+.dl:hover{{border-color:var(--brand2)}}
 </style>
 </head>
 <body>
@@ -194,6 +196,7 @@ a.jump b{{color:var(--brand2)}}
     <div class="panel"><h2>彩排流程<em>7:45–9:04</em></h2>
       <div class="tw">{rows(REHEARSAL, ["時間","分","內容","備註"])}</div>
       <div class="note">8:09–8:24 為布樂器硬窗口；此段一亂，後段全亂。步驟與配置已移入<a class="il" href="./handbook.html#stage">「舞台」頁〈彩排換檔時間〉</a>。</div>
+      <a class="dl" href="./rehearsal-sheet.pdf" download>⤓ 下載彩排表 PDF</a><span style="font-size:12px;color:var(--sub)">A4 橫式・一頁・可列印</span>
     </div>
   </section>
 
@@ -201,6 +204,7 @@ a.jump b{{color:var(--brand2)}}
     <div class="panel"><h2>正式演出<em>13 段</em></h2>
       <div class="tw">{rows(SHOW, ["時間","分","節目","人數","曲目／備註"])}</div>
       <div class="note">節目名以紙本為準；「街文／街舞」「熱舞」寫法待統一。</div>
+      <a class="dl" href="./show-sheet.pdf" download>⤓ 下載正式節目 PDF</a><span style="font-size:12px;color:var(--sub)">A4 橫式・一頁・可列印</span>
     </div>
   </section>
 
