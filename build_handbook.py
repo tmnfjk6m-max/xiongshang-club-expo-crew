@@ -233,17 +233,7 @@ a.jump b{{color:var(--brand2)}}
       <div class="note">此序依 12/01 聽記與 8/24 起彩時限擬，未經實地演練；8/18 預訓時按此跑一次再定稿。</div>
       <div class="alert"><b>趕不上就不硬撐</b>——逾 8:24 未就緒，回報舞台總監，由總召決定縮該團彩排或順延。</div>
 
-      <h3 style="font-size:15px;margin:18px 0 2px">舞台配置<em style="font-style:normal;font-size:12px;color:#9a9487;margin-left:6px">定稿 v5・「0–1 分 清台定位」之所本</em></h3>
-      <figure class="fig">
-        <a href="./stage-plan.png" target="_blank" rel="noopener"><img src="./stage-plan.png" alt="雄商社展舞台配置圖：爵士鼓置背板正中，鋼琴居最左、低音吉他居最右，四台音箱分指樂手，前緣左右監聽朝內，鼓手腳下另置監聽"></a>
-        <figcaption>平面示意，非比例尺。鼓組面朝觀眾席、鼓手背對觀眾；下緣為觀眾席（↓ 方向）。定稿 v5；<b>點圖可開原圖放大</b>。</figcaption>
-      </figure>
-
-      <h3 style="font-size:15px;margin:18px 0 2px">鼓件拆分<em style="font-style:normal;font-size:12px;color:#9a9487;margin-left:6px">八組・「1–7 分 鼓組」之細目</em></h3>
-      <p style="font-size:13.5px;margin:4px 0">上組按號碼上、下組按號碼撤：① 鼓椅先落、⑧ 落地鼓最後上；撤收反序。兩人一組、一人抓兩把位。</p>
-      <div class="drumfig">{{DRUM_PLAN}}</div>
-      <div class="drumfig">{{DRUM_ELEV}}</div>
-      <div class="note">銅鈸分屬：④ 17″、⑦ 19″ 暨鈸架由<b>廠商</b>隨器材帶；⑥ 18″ 由<b>學生自備</b>。餘鼓件由音響音控組布置，收工按此八組逆序撤。</div>
+      
     </div>
 
     <div class="panel"><h2>訊號與供電<em>兩張圖</em></h2>
@@ -290,6 +280,18 @@ a.jump b{{color:var(--brand2)}}
     <div class="panel" id="teardown"><h2>換場步驟<em>樂器類 · 小幫手</em></h2>
       <p style="font-size:13.5px;margin:4px 0">① 先拔樂器端 input（約 12 條）② DI 與音箱連接線拆離 ③ DI 移至舞台後，保留總線 ④ 鼓組至少 4 人：一人抓兩把位、一人翻鼓、兩人抬主體。</p>
       <div class="note">要壓到 5 分，須 6 人預訓；否則按 15–20 分計。</div>
+
+<h3 style="font-size:15px;margin:18px 0 2px">舞台配置<em style="font-style:normal;font-size:12px;color:#9a9487;margin-left:6px">定稿 v5・撤收依此回位</em></h3>
+      <figure class="fig">
+        <a href="./stage-plan.png" target="_blank" rel="noopener"><img src="./stage-plan.png" alt="雄商社展舞台配置圖：爵士鼓置背板正中，鋼琴居最左、低音吉他居最右，四台音箱分指樂手，前緣左右監聽朝內，鼓手腳下另置監聽"></a>
+        <figcaption>平面示意，非比例尺。鼓組面朝觀眾席、鼓手背對觀眾；下緣為觀眾席（↓ 方向）。定稿 v5；<b>點圖可開原圖放大</b>。</figcaption>
+      </figure>
+
+      <h3 style="font-size:15px;margin:18px 0 2px">鼓件拆分<em style="font-style:normal;font-size:12px;color:#9a9487;margin-left:6px">八組・撤收反序</em></h3>
+      <p style="font-size:13.5px;margin:4px 0">撤收自 ⑧ 落地鼓起、至 ① 鼓椅止；鈸先卸、鼓後移。兩人一組、一人抓兩把位，鼓主體另需二人抬。</p>
+      <div class="drumfig">{{DRUM_PLAN}}</div>
+      <div class="drumfig">{{DRUM_ELEV}}</div>
+      <div class="note">銅鈸分屬：④ 17″、⑦ 19″ 暨鈸架由<b>廠商</b>隨器材帶；⑥ 18″ 由<b>學生自備</b>。餘鼓件由音響音控組布置，收工按此八組逆序撤。</div>
     </div>
   </section>
 
