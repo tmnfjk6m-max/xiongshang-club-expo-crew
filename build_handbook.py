@@ -412,8 +412,8 @@ if (OUT.parent / VIDEO_FILE).exists():
                     f'<source src="./{VIDEO_FILE}" type="video/mp4">'
                     f'您的瀏覽器不支援內嵌影片，<a href="./{VIDEO_FILE}">點此下載</a>。</video>')
 else:
-    _route_video = ('<div class="note"><b>影片待補</b>：示範片置入本目錄名為 '
-                    f'<code>{VIDEO_FILE}</code>，重跑 build_handbook.py 即自動嵌入。</div>')
+    _route_video = ('<!-- 建置提示：將示範片存為 ' + VIDEO_FILE + ' 後重跑 build_handbook.py 即自動嵌入 -->'
+                    '<div class="note"><b>示範影片待補</b>——影片尚未就位，稍後補上。</div>')
 TPL = TPL.replace("__ROUTE_VIDEO__", _route_video)
 
 _i = TPL.index('  <section class="view" data-v="stage" hidden>')
