@@ -143,6 +143,8 @@ html[data-theme="dark"] a.il{{color:var(--accent)}}
 .alert b{{color:var(--warn)}}
 .fig{{margin:0}}
 .fig img{{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;background:#fff}}
+.fig video{{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;background:#000}}
+.vid .vcap{{font-size:12px;color:var(--sub);margin-top:7px;line-height:1.6}}
 .fig figcaption{{font-size:12px;color:var(--sub);margin-top:7px;line-height:1.6}}
 .bottombar{{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;background:var(--card);border-top:1px solid var(--line);
  padding:6px 0 calc(env(safe-area-inset-bottom) + 6px)}}
@@ -229,7 +231,7 @@ a.jump b{{color:var(--brand2)}}
       <p style="font-size:13.5px;margin:4px 0">樂器 → DI Box（一進二出）：一路主系統、一路樂手音箱。<br>
       無線麥：手握麥克風 → 接收器 → 聲卡 → 電腦；電腦 3.5 mm 輸出 → 混音器。</p>
       <p style="font-size:13.5px;margin:4px 0">供電：4 條插座，後台 1、前台 1 為主；鍵盤電源與踏板用原廠件。</p>
-      <div class="note">DI 三孔：輸入（樂器）、輸出（系統）、連接（樂手音箱）。</div>
+      <div class="note">DI 三孔：輸入（樂器）、輸出（系統）、連接（樂手音箱）。詳見<a class="il" href="./stage.html#route">舞台頁〈訊號走向〉</a>。</div>
     </div>
   </section>
 
@@ -266,6 +268,20 @@ a.jump b{{color:var(--brand2)}}
       </figure>
       <p style="font-size:13.5px;margin:4px 0">一路進、二路出：樂器 → INPUT，LINK 直通音箱；另由 OUTPUT 出 XLR 平衡訊號至混音系統。</p>
       <div class="alert"><b>三條鐵律</b>：POWER＝ON、LIFT＝EARTH、衰減＝0dB——二鈕撥定即不再動；換場、換琴皆不切 20dB；藍燈不亮先查 9V 電池與插頭。</div>
+    </div>
+    <div class="panel" id="route"><h2>訊號走向<em>一進二出 · 樂器→DI→音箱＋混音</em></h2>
+      <figure class="fig">
+        <a href="./signal-flow.svg" target="_blank" rel="noopener"><img src="./signal-flow.svg" alt="訊號走向圖：樂器以 6.3 mm 導線入 DI 乙面 INPUT，乙面 LINK 直通樂手音箱 Input，甲面 OUTPUT 出 XLR 平衡訊號入混音系統一軌，再經主系統送觀眾"></a>
+        <figcaption>一條線進、兩條線出。<b>樂手聽音箱、觀眾聽主系統</b>，兩路同源；<b>點圖可開原圖放大</b>。</figcaption>
+      </figure>
+      <p style="font-size:13.5px;margin:4px 0">① <b>樂器 Output → 乙面 INPUT</b>（6.3 mm）：吉他、貝斯取樂器自身輸出；鍵盤取延音踏板 Output。</p>
+      <p style="font-size:13.5px;margin:4px 0">② <b>乙面 LINK → 樂手音箱 Input</b>（6.3 mm）：直通、不再放大；<b>樂手以此聽自己</b>，音箱音量只作用於台上。</p>
+      <p style="font-size:13.5px;margin:4px 0">③ <b>甲面 OUTPUT → 混音系統一軌</b>（XLR 平衡）：音量由混音器增益決定，<b>與音箱互不相奪</b>。</p>
+      <div class="alert"><b>LINK 只出不入</b>——音箱端訊號萬不可回灌 DI；XLR 一路直入混音器，不繞經音箱。</div>
+      <div class="fig vid">
+        __ROUTE_VIDEO__
+        <p class="vcap">示範片：音源一入、兩路同出，依①→②→③次序看。</p>
+      </div>
     </div>
     <div class="panel" id="install"><h2>彩排換檔時間<em>15 分窗口 · 小幫手</em></h2>
       <div class="tl">
@@ -390,6 +406,16 @@ if(localStorage.getItem("xs-theme") === "dark") document.documentElement.dataset
 '''
 
 # ── 舞台獨立成頁 ─────────────────────────────────────────────
+VIDEO_FILE = "signal-flow-demo.mp4"
+if (OUT.parent / VIDEO_FILE).exists():
+    _route_video = ('<video controls preload="metadata" playsinline>'
+                    f'<source src="./{VIDEO_FILE}" type="video/mp4">'
+                    f'您的瀏覽器不支援內嵌影片，<a href="./{VIDEO_FILE}">點此下載</a>。</video>')
+else:
+    _route_video = ('<div class="note"><b>影片待補</b>：示範片置入本目錄名為 '
+                    f'<code>{VIDEO_FILE}</code>，重跑 build_handbook.py 即自動嵌入。</div>')
+TPL = TPL.replace("__ROUTE_VIDEO__", _route_video)
+
 _i = TPL.index('  <section class="view" data-v="stage" hidden>')
 _j = TPL.index('  <section class="view" data-v="fix" hidden>')
 _stage_raw = TPL[_i:_j]

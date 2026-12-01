@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700">
+<rect width="1600" height="700" fill="#f6f3ec"/>
+<style>text{font-family:'Noto Sans CJK TC','PingFang TC','Hiragino Sans CNS',sans-serif;}</style>
+<rect x="60" y="234" width="264" height="132" rx="14" fill="#fffdf7" stroke="#c9c3b4" stroke-width="1.6"/>
+<text x="192.0" y="296.0" font-size="26" fill="#2b2b2b" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1.0">樂器</text>
+<text x="192.0" y="330.0" font-size="19" fill="#6f6b61" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1.0">吉他／貝斯／鍵盤</text>
+<text x="192" y="392" font-size="19" fill="#6f6b61" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1.0">自樂器 Output 出 6.3 mm TS</text>
+<rect x="430" y="120" width="400" height="440" rx="18" fill="#fffdf7" stroke="#2b2b2b" stroke-width="2"/>
+<text x="630.0" y="162" font-size="27" fill="#2b2b2b" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1.0">DI 直通盒</text>
+<text x="630.0" y="192" font-size="18" fill="#6f6b61" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1.0">乙面朝樂器與音箱・甲面朝混音</text>
+<rect x="480" y="250" width="300" height="62" rx="10" fill="#fdfbf4" stroke="#c9c3b4"/>
+<rect x="480" y="250" width="7" height="62" rx="3" fill="#2f7d4f"/>
+<text x="510" y="276" font-size="22" fill="#2b2b2b" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1.0">INPUT</text>
+<text x="510" y="300" font-size="17" fill="#6f6b61" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1.0">6.3 mm 進</text>
+<rect x="480" y="350" width="300" height="62" rx="10" fill="#fdfbf4" stroke="#c9c3b4"/>
+<rect x="480" y="350" width="7" height="62" rx="3" fill="#2f8fe0"/>
+<text x="510" y="376" font-size="22" fill="#2b2b2b" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1.0">LINK</text>
+<text x="510" y="400" font-size="17" fill="#6f6b61" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1.0">6.3 mm 直通出</text>
+<rect x="480" y="450" width="300" height="62" rx="10" fill="#fdfbf4" stroke="#c9c3b4"/>
+<rect x="480" y="450" width="7" height="62" rx="3" fill="#2b2b2b"/>
+<text x="510" y="476" font-size="22" fill="#2b2b2b" font-weight="700" text-anchor="start" letter-spacing="0" opacity="1.0">OUTPUT</text>
+<text x="510" y="500" font-size="17" fill="#6f6b61" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1.0">XLR 平衡出</text>
+<path d="M 324 300 L 474 281" fill="none" stroke="#2b2b2b" stroke-width="3"/>
+<polygon points="474,281 458,272 458,290" fill="#2b2b2b"/>
+<text x="414" y="338" font-size="18" fill="#6f6b61" font-weight="500" text-anchor="middle" letter-spacing="0" opacity="1.0">6.3 mm 導線</text>
+<rect x="1090" y="150" width="330" height="130" rx="14" fill="#fffdf7" stroke="#c9c3b4" stroke-width="1.6"/>
+<text x="1255.0" y="211.0" font-size="26" fill="#2b2b2b" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1.0">樂手音箱</text>
+<text x="1255.0" y="245.0" font-size="19" fill="#6f6b61" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1.0">Input 孔・樂手聽自己</text>
+<path d="M 830 381 C 900 381, 1014 215, 1084 215" fill="none" stroke="#2b2b2b" stroke-width="3"/>
+<polygon points="1084,215 1068,206 1068,224" fill="#2b2b2b"/>
+<text x="938" y="302" font-size="18" fill="#2f8fe0" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1.0">LINK 直通</text>
+<circle cx="854" cy="366" r="17" fill="#2f8fe0"/>
+<text x="854" y="372" font-size="17" fill="#fff" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1.0">②</text>
+<rect x="1090" y="420" width="330" height="150" rx="14" fill="#fffdf7" stroke="#c9c3b4" stroke-width="1.6"/>
+<text x="1255.0" y="491.0" font-size="26" fill="#2b2b2b" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1.0">混音系統</text>
+<text x="1255.0" y="525.0" font-size="19" fill="#6f6b61" font-weight="400" text-anchor="middle" letter-spacing="0" opacity="1.0">XLR 入一軌 → 主系統送觀眾</text>
+<path d="M 830 481 C 900 481, 1014 495, 1084 495" fill="none" stroke="#2b2b2b" stroke-width="3"/>
+<polygon points="1084,495 1068,486 1068,504" fill="#2b2b2b"/>
+<text x="938" y="548" font-size="18" fill="#2b2b2b" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1.0">XLR 平衡</text>
+<circle cx="854" cy="472" r="17" fill="#2b2b2b"/>
+<text x="854" y="478" font-size="17" fill="#fff" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1.0">③</text>
+<circle cx="388" cy="291" r="17" fill="#2f7d4f"/>
+<text x="388" y="297" font-size="17" fill="#fff" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1.0">①</text>
+<line x1="60" y1="612" x2="1540" y2="612" stroke="#c9c3b4" stroke-width="1.5"/>
+<text x="60" y="652" font-size="19" fill="#2b2b2b" font-weight="500" text-anchor="start" letter-spacing="0" opacity="1.0">一進二出：兩路同源，不分岔、不衰減；音箱音量與混音器增益各自獨立，互不相奪。</text>
+</svg>
