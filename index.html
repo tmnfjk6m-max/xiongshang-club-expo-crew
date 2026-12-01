@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12305c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>雄商校慶社團成果展 · 幕後工作人員索引</title>
+<style>
+:root{
+  --bg:#f5f6f8; --card:#ffffff; --ink:#111820; --sub:#5a6672; --line:#e4e8ee;
+  --brand:#12305c; --brand2:#2a6a9e; --accent:#d99a2b; --ok:#1f8a5b; --warn:#b8452f;
+  --pill:#eef2f7; --pill-ink:#3b4a5c; --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
+}
+html[data-theme="dark"]{
+  --bg:#0d1218; --card:#161e27; --ink:#e9eef4; --sub:#9aa8b6; --line:#26313c;
+  --brand:#0f2136; --brand2:#1d3f66; --accent:#e6b04a; --ok:#3fae7d; --warn:#e07a5f;
+  --pill:#1e2831; --pill-ink:#b8c6d4; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+.wrap{max-width:720px;margin:0 auto;padding:0 14px 104px}
+
+/* ---------- header ---------- */
+header.top{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(155deg,#0d2544 0%,#12305c 42%,#22557f 78%,#2f6f97 100%);
+  padding:calc(env(safe-area-inset-top) + 16px) 16px 18px;
+}
+header.top::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(120px 180px at 86% -20%,rgba(230,176,74,.32),transparent 70%),
+    radial-gradient(180px 140px at 4% 110%,rgba(120,200,255,.20),transparent 70%);
+}
+.hd-in{max-width:720px;margin:0 auto;position:relative;z-index:1}
+.kicker{font-size:12px;letter-spacing:.14em;color:#a9c6e4;text-transform:uppercase}
+h1{margin:6px 0 2px;font-size:clamp(21px,6.4vw,27px);letter-spacing:.02em;line-height:1.28}
+h1 small{display:block;font-size:13px;font-weight:500;letter-spacing:.08em;color:#cfe0ef;margin-top:6px}
+.hd-meta{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:12px;font-size:13px;color:#d7e5f2}
+.hd-meta b{font-weight:600;color:#fff}
+.stat{margin-top:14px;display:flex;align-items:center;gap:10px;font-size:12.5px;color:#cfe0ef}
+.bar{flex:1;height:6px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#e6b04a,#f6d48a);transition:width .35s ease}
+.tbtn{
+  position:absolute;top:calc(env(safe-area-inset-top) + 10px);right:12px;z-index:3;
+  width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.10);color:#fff;font-size:17px;line-height:1;
+}
+
+/* ---------- search & chips ---------- */
+.stickytools{
+  position:sticky;top:0;z-index:20;background:var(--bg);
+  padding:10px 0 8px;border-bottom:1px solid transparent;
+}
+.stickytools.on{border-bottom-color:var(--line);box-shadow:0 6px 16px rgba(10,20,40,.06)}
+.sbox{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 12px;height:46px;box-shadow:var(--shadow)}
+.sbox span{font-size:15px;color:var(--sub)}
+.sbox input{
+  flex:1;border:0;background:transparent;outline:0;font-size:16px;color:var(--ink);height:44px;
+  font-family:inherit;
+}
+.sbox button{border:0;background:var(--pill);color:var(--pill-ink);border-radius:99px;font-size:12px;padding:5px 10px;font-family:inherit}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--sub);
+  border-radius:99px;padding:8px 13px;font-size:13.5px;font-family:inherit;white-space:nowrap;
+}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ---------- group ---------- */
+.grp{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  margin:12px 0;box-shadow:var(--shadow);overflow:hidden;
+}
+.grp>summary{
+  display:flex;align-items:center;gap:10px;padding:14px 15px;list-style:none;cursor:pointer;
+  min-height:56px;
+}
+.grp>summary::-webkit-details-marker{display:none}
+.grp .gbar{width:4px;align-self:stretch;min-height:30px;border-radius:99px;flex:0 0 4px}
+.gtxt{flex:1;min-width:0}
+.gname{font-size:16.5px;font-weight:700;letter-spacing:.01em}
+.gsub{font-size:12px;color:var(--sub);margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gcount{font-size:12px;color:var(--sub);background:var(--pill);border-radius:99px;padding:4px 9px;flex:0 0 auto}
+.gcount.full{background:rgba(31,138,91,.14);color:var(--ok)}
+.chev{color:var(--sub);font-size:12px;transition:transform .2s}
+.grp[open] .chev{transform:rotate(90deg)}
+
+/* ---------- role ---------- */
+.role{padding:13px 15px;border-top:1px solid var(--line)}
+.role:first-of-type{border-top:1px solid var(--line)}
+.role-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.role-h h3{margin:0;font-size:15.5px;font-weight:650;letter-spacing:.01em}
+.pill{font-size:11.5px;background:var(--pill);color:var(--pill-ink);border-radius:99px;padding:2px 8px}
+.duty{margin:7px 0 0;padding-left:17px;color:var(--sub);font-size:13.8px;line-height:1.62}
+.duty li{margin:2px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.tags span{font-size:11.5px;color:var(--pill-ink);background:var(--pill);border-radius:6px;padding:3px 7px}
+.assign{
+  margin-top:10px;width:100%;min-height:42px;border-radius:11px;border:1px dashed var(--line);
+  background:transparent;color:var(--sub);font-size:14px;font-family:inherit;
+}
+.assign:active{background:var(--pill)}
+.who{
+  margin-top:10px;display:flex;align-items:center;gap:10px;
+  background:rgba(31,138,91,.10);border:1px solid rgba(31,138,91,.28);border-radius:11px;padding:9px 11px;
+}
+.who .nm{font-weight:650;font-size:14.5px}
+.who .ph{font-size:12.5px;color:var(--sub)}
+.who .x{margin-left:auto;border:0;background:transparent;color:var(--warn);font-size:12.5px;font-family:inherit;padding:6px 4px}
+.editor{margin-top:10px;display:grid;gap:8px}
+.editor input{
+  height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);
+  padding:0 12px;font-size:16px;font-family:inherit;outline:0;
+}
+.editor input:focus{border-color:var(--brand2)}
+.erow{display:flex;gap:8px}
+.btn{
+  flex:1;height:44px;border-radius:10px;border:0;font-size:15px;font-family:inherit;font-weight:600;
+}
+.btn.primary{background:var(--brand);color:#fff}
+.btn.ghost{background:var(--pill);color:var(--pill-ink)}
+
+/* ---------- timeline ---------- */
+#view-time .tl{position:relative;padding-left:22px}
+#view-time .tl::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.ev{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px;box-shadow:var(--shadow)}
+.ev::before{content:"";position:absolute;left:-22px;top:18px;width:9px;height:9px;border-radius:50%;background:var(--brand2);border:2px solid var(--bg)}
+.ev.hard::before{background:var(--warn)}
+.ev .t{font-size:12.5px;color:var(--brand2);font-weight:700;letter-spacing:.04em}
+.ev h3{margin:2px 0 4px;font-size:15.5px}
+.ev p{margin:0;font-size:13.5px;color:var(--sub)}
+.ev .own{display:inline-block;margin-top:7px;font-size:11.5px;background:var(--pill);color:var(--pill-ink);border-radius:99px;padding:3px 9px}
+
+/* ---------- more ---------- */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px;margin:12px 0;box-shadow:var(--shadow)}
+.panel h2{margin:0 0 8px;font-size:15.5px;letter-spacing:.02em}
+.panel p{margin:6px 0;font-size:13.8px;color:var(--sub)}
+.panel a{color:var(--brand2)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:13.8px;margin-top:6px}
+.kv dt{color:var(--sub)}
+.kv dd{margin:0;color:var(--ink)}
+textarea{
+  width:100%;min-height:120px;border:1px solid var(--line);border-radius:11px;background:var(--bg);
+  color:var(--ink);padding:10px;font-size:13px;font-family:ui-monospace,Menlo,monospace;resize:vertical;
+}
+.note{font-size:12.5px;color:var(--sub);margin-top:8px;line-height:1.55}
+
+/* ---------- tabbar ---------- */
+.tabbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;
+  background:var(--card);border-top:1px solid var(--line);
+  padding-bottom:env(safe-area-inset-bottom);
+  box-shadow:0 -6px 20px rgba(16,24,40,.06);
+}
+.tabbar button{
+  flex:1;height:56px;border:0;background:transparent;color:var(--sub);
+  font-size:11.5px;font-family:inherit;display:flex;flex-direction:column;align-items:center;gap:2px;padding-top:8px;
+}
+.tabbar button i{font-style:normal;font-size:18px;line-height:1}
+.tabbar button.on{color:var(--brand)}
+html[data-theme="dark"] .tabbar button.on{color:#7fb3e0}
+.hidden{display:none !important}
+.empty{text-align:center;color:var(--sub);font-size:14px;padding:36px 0}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <button class="tbtn" id="themeBtn" aria-label="切換明暗">☾</button>
+  <div class="hd-in">
+    <div class="kicker">高雄高商 · 校慶社團成果展</div>
+    <h1>幕後工作人員索引<small>CREW INDEX · 廠商版節目單對應</small></h1>
+    <div class="hd-meta">
+      <span>地點 <b>活動中心</b></span>
+      <span>彩排 <b>08:00–09:04</b></span>
+      <span>正式 <b>09:30–11:29</b></span>
+      <span>社團 <b>10 團</b></span>
+    </div>
+    <div class="stat">
+      <span id="statText">已指派 0 / 31</span>
+      <div class="bar"><i id="barFill"></i></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stickytools" id="tools">
+    <div class="sbox">
+      <span>🔍</span>
+      <input id="q" type="search" placeholder="搜尋崗位、職責、姓名" autocomplete="off">
+      <button id="clearQ">清除</button>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <main id="view-index"></main>
+
+  <section id="view-time" class="hidden"></section>
+
+  <section id="view-more" class="hidden"></section>
+</div>
+
+<nav class="tabbar" id="tabbar">
+  <button data-v="index" class="on"><i>▤</i>索引</button>
+  <button data-v="time"><i>◷</i>時序</button>
+  <button data-v="more"><i>⋯</i>更多</button>
+</nav>
+
+<script>
+const CREW = [
+  {id:"cmd",name:"總召組",code:"CH1",color:"#c0392b",hours:"07:00 到場 · 最後離場",roles:[
+    {id:"chair",name:"總召",time:"07:00–收工",duty:["全場唯一決策點：對廠商、校方、社團三方發言","09:15 停彩令準時下達；正式演出超時即砍曲或併曲","持總流程表與各團現況，每 15 分與副召對時"],eq:["對講機 CH1","流程表","哨子"]},
+    {id:"vice",name:"副召",time:"07:00–收工",duty:["總召不在時全權代理，不另開決策線","盯後台動線與人流，禁止非該團人員進入側幕","管對講秩序：非緊急事項不在 CH1 長講"],eq:["對講機 CH1","後台平面圖"]},
+    {id:"sec",name:"執行秘書",time:"07:30–11:40",duty:["流程表即時改版，記錄每段實際起訖與延誤分鐘","每團上場前 5 分發佈「現在／下一團」","收齊各組回報，統一對總召"],eq:["平板或手機","修訂表","計時器"]}
+  ]},
+
+  {id:"stage",name:"舞台場務組",code:"CH2",color:"#8e44ad",hours:"07:10 到場 · 撤場完畢",roles:[
+    {id:"sd",name:"舞台總監",time:"07:15–11:30",duty:["掌上下場口令：就位、上、下、清場","依節目單確認每團器材定位（鼓、kb、音箱、麥架）","換場 20–50 秒內完成，做不到即回報總召改併段"],eq:["對講機 CH2","哨子","定位膠帶"]},
+    {id:"call",name:"催場（前台側）",time:"08:00–11:29",duty:["依二簽名單點名，提前 2 團集合於側幕","確認曲目與上台人數與節目單一致","未到即通報副召，不自行找人"],eq:["名冊","對講機 CH2"]},
+    {id:"door",name:"後台通道管制",time:"07:30–11:30",duty:["只放行該團與器材組，其餘一律擋下","維持側幕淨空，禁拍照與直播","外校團進出時全程陪同"],eq:["識別證","對講機 CH2"]},
+    {id:"pos",name:"樂器定位",time:"07:20–08:00 架設",duty:["鼓組、kb、吉他／貝斯音箱貼定位記號","每團換場前確認回位，誤差超過 10 公分即校正","收工負責撕除殘膠"],eq:["膠帶","量尺","標籤筆"]}
+  ]},
+
+  {id:"audio",name:"音響音控組",code:"CH3",color:"#16688a",hours:"07:20 到場 · 音檔歸檔",roles:[
+    {id:"foh",name:"主音控（FOH）",time:"07:30–11:30",duty:["全場混音，獨唱與合奏平衡","依彩排實測設定各團場景（scene）記憶","中場與謝幕音樂由本台統一播放"],eq:["混音台","對講機 CH3"]},
+    {id:"play",name:"副音控（播放）",time:"08:00–11:29",duty:["依時刻表播放各團音檔，前 10 秒預備","中場註記「音控 ×2」待確認：兩組交接或兩首音樂","每團結束即歸零，防下一團誤播"],eq:["播放筆電","音檔清單","備用線"]},
+    {id:"mic",name:"無線麥管理",time:"07:30–11:30",duty:["8 支分配表隨身，備用 1 支常備","換場即回收、換電池（每段前檢查電量）","耳掛與手持分袋，貼團名標籤"],eq:["8 支無線麥","電池","標籤"]},
+    {id:"mon",name:"監聽與舞台音",time:"08:00–11:29",duty:["舞台監聽送量，抑制回饋","獨舞與樂團需求分別記錄","與舞台總監同頻確認上下場靜音"],eq:["監聽喇叭","對講機 CH3"]}
+  ]},
+
+  {id:"light",name:"燈光組",code:"CH4",color:"#b7791f",hours:"07:30 到場 · 燈具歸位",roles:[
+    {id:"ld",name:"燈控",time:"07:30–11:30",duty:["面光、側光、天幕依節目單分段設 cue","換場 cue 與舞台總監口令同步","謝幕全亮，散場留安全照明"],eq:["燈控台","cue 表"]},
+    {id:"follow",name:"追蹤燈",time:"09:30–11:29",duty:["獨舞、主唱、致詞追蹤","不追觀眾席，避免掃射","與攝影機位協調不打架"],eq:["追蹤燈","對講機 CH4"]}
+  ]},
+
+  {id:"gear",name:"器材組",code:"CH5",color:"#2f6f4f",hours:"07:00 下貨 · 點交後離場",roles:[
+    {id:"gearlead",name:"器材統籌",time:"07:00–收工",duty:["器材清單借還，逐項簽收（校產與廠商分開）","缺件即報，不以替代品自行補","收工三步：撤器材→點交→場復"],eq:["清單","簽收單","麥克筆"]},
+    {id:"amp",name:"音箱與線材",time:"07:20–11:30",duty:["吉他音箱 2、貝斯音箱 1、kb 音箱 1 就位與試音","導線、電源延長線走後側並貼地","演出中待命處理雜訊與斷訊"],eq:["音箱 ×4","導線","膠帶"]},
+    {id:"drum",name:"鼓組與支架",time:"07:20–11:30",duty:["鼓組 1、譜架、麥架、kb 架架設與高度確認","每團換場後歸位","收工拆解裝袋，螺絲零件集中"],eq:["鼓組","譜架","麥架","kb 架"]}
+  ]},
+
+  {id:"recv",name:"接待簽到組",code:"CH6",color:"#2b6cb0",hours:"07:30 到場 · 送客完畢",roles:[
+    {id:"sign1",name:"一簽（07:45）",time:"07:45 前就位",duty:["社團簽到、發識別證與流程小卡","確認音檔已交、器材需求已報","未到 07:55 即通報副召"],eq:["名冊","識別證","小卡"]},
+    {id:"sign2",name:"二簽（09:00）",time:"09:00 前就位",duty:["上台前 30 分點名，確認人數與曲目","核對外校團名單與帶隊老師","結果同步催場"],eq:["名冊","對講機 CH6"]},
+    {id:"guest",name:"外校接待",time:"08:30–11:40",duty:["雄中、瑞祥、前鎮三校引導至休息區","說明動線、洗手間、飲水位置","離場時引導至集合點並致謝"],eq:["動線圖","飲水"]}
+  ]},
+
+  {id:"art",name:"美宣組",code:"CH7",color:"#97266d",hours:"07:30 到場 · 佈置撤除",roles:[
+    {id:"kv",name:"主視覺與看板",time:"07:30–09:00 佈置",duty:["主視覺看板定位、校名與活動名不得錯字","燈光下檢視反光與陰影","演出中不離場，隨手扶正"],eq:["看板","束帶","備用貼紙"]},
+    {id:"sign",name:"指示牌與動線",time:"07:30–09:00",duty:["入口、後台、休息區、洗手間四類指示","外校看得懂的雙語或圖示","散場後收回集中"],eq:["指示牌","立架"]},
+    {id:"backdrop",name:"舞台背板與字樣",time:"07:30–09:15",duty:["背板平整、字樣無破損","依節目單核對主辦與協辦單位名稱","破損即拍照回報總召"],eq:["背板","膠帶","相機"]}
+  ]},
+
+  {id:"photo",name:"攝影紀錄組",code:"CH8",color:"#4a5568",hours:"07:30 到場 · 當日交檔",roles:[
+    {id:"still",name:"平面攝影",time:"07:45–11:40",duty:["每團至少 3 張可用定裝照（含全團與特寫）","機位不擋觀眾與追蹤燈","當日交檔，命名：團名_序號"],eq:["相機","備用電池","記憶卡"]},
+    {id:"video",name:"動態錄影",time:"08:00–11:40",duty:["全程錄影，機位固定不動","收音以現場音為主，避免講話聲","分檔每團一段，便於後製"],eq:["攝影機","腳架","麥克風"]},
+    {id:"social",name:"社群即時",time:"09:30–11:29",duty:["限動、貼文素材即時產出","公開內容不標註學生全名與班級","統一 hashtag 與標註主辦"],eq:["手機","行動電源"]}
+  ]},
+
+  {id:"flex",name:"機動組",code:"CH9",color:"#718096",hours:"07:30 到場 · 場復完畢",roles:[
+    {id:"flexA",name:"機動 A（後台）",time:"07:30–11:40",duty:["各組缺人即補，不另設崗","搬運、臨時器材、突發處理","聽 CH1 呼叫，5 分鐘內到位"],eq:["對講機 CH9","手套"]},
+    {id:"flexB",name:"機動 B（觀眾席）",time:"09:00–11:40",duty:["入口秩序、走道不站人、前緣不坐人","協助行動不便者入座","演出中不開閃光、不走動"],eq:["對講機 CH9","手電筒（低亮）"]},
+    {id:"aid",name:"醫護與飲水",time:"07:30–11:40",duty:["簡易醫藥箱（OK 繃、碘酒、冰敷袋）","工作人員飲水補給，每小時補一次","暈眩、扭傷即通報並陪同至保健室"],eq:["醫藥箱","飲水","冰敷袋"]}
+  ]},
+
+  {id:"doc",name:"文書行政組",code:"CH10",color:"#805ad5",hours:"07:30 到場 · 一週內結案",roles:[
+    {id:"reg",name:"報名與保險",time:"07:30–11:40",duty:["名冊、家長同意書、保險名單三表一致","外校人員另冊管理","當日封存，不隨意翻閱"],eq:["名冊","同意書","保險單"]},
+    {id:"money",name:"經費與核銷",time:"演出後一週內",duty:["單據、零用金、廠商請款逐筆登記","當日先收齊發票與收據","超支即報，不先墊不後補"],eq:["單據夾","記帳表"]},
+    {id:"report",name:"紀錄與成果",time:"演出後一週內",duty:["會議紀錄、活動成果報告","彙整攝影組素材成冊","留存給下一屆作為交接底稿"],eq:["筆電","範本"]}
+  ]}
+];
+
+const TIMELINE = [
+  {t:"07:00",h:"工作人員到場",d:"開門、器材車下貨、總召晨會分工，對講機開機試訊。",o:"總召組",hard:true},
+  {t:"07:20",h:"舞台架設",d:"鼓組、kb、吉他／貝斯音箱定位，線材走後側貼地。",o:"器材組"},
+  {t:"07:45",h:"一簽（彩排前 15 分）",d:"社團簽到、發識別證、確認音檔已交。",o:"接待簽到組"},
+  {t:"08:00",h:"彩排開始",d:"依紙本序：康輔、雄商熱舞、雄中熱舞、瑞祥熱舞、雄商韓舞、雄商街文、雄商民吉、前鎮吉他、瑞祥熱音、雄商熱音。",o:"舞台場務組"},
+  {t:"09:00",h:"二簽（上台前 30 分）",d:"點名、確認曲目與人數，結果同步催場。",o:"接待簽到組"},
+  {t:"09:04",h:"彩排表定結束",d:"紙本另註 09:15 停止彩排，09:04–09:15 共 11 分作補彩緩衝。",o:"總召組"},
+  {t:"09:15",h:"停止彩排（硬線）",d:"逾時即切；轉全員整備、觀眾入場、音控歸零。",o:"總召組",hard:true},
+  {t:"09:30",h:"正式開演",d:"開場 5 分，接雄商熱音 15 分。",o:"舞台場務組",hard:true},
+  {t:"10:31",h:"中場 10 分",d:"手寫「音控 ×2」待確認：兩組音控交接，或兩首中場音樂。",o:"音響音控組"},
+  {t:"11:29",h:"演出結束",d:"謝幕、合影、觀眾疏散。",o:"總召組"},
+  {t:"11:30",h:"收工三步",d:"撤器材 → 點交簽收 → 場復（地板、線槽、垃圾、殘膠）。",o:"器材組",hard:true}
+];
+
+/* ---------- storage ---------- */
+const KEY = "xscrew.assign.v1";
+let store = {};
+try { store = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e){ store = {}; }
+const saveStore = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch(e){} };
+
+const TOTAL = CREW.reduce((n,g)=>n+g.roles.length,0);
+
+/* ---------- helpers ---------- */
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const keyOf = (gid, rid) => gid + "/" + rid;
+const assignedCount = () => Object.values(store).filter(v=>v && v.name && v.name.trim()).length;
+const norm = s => String(s||"").toLowerCase();
+
+function roleMatches(g, r, q){
+  if(!q) return true;
+  const hay = [g.name,g.code,r.name,r.time,store[keyOf(g.id,r.id)]?.name||"",store[keyOf(g.id,r.id)]?.phone||"",...r.duty,...(r.eq||[])].join(" ");
+  return norm(hay).includes(norm(q));
+}
+
+function roleHTML(g, r){
+  const k = keyOf(g.id, r.id);
+  const a = store[k];
+  const filled = a && a.name && a.name.trim();
+  return `<div class="role" id="r-${g.id}-${r.id}" data-k="${k}">
+    <div class="role-h"><h3>${esc(r.name)}</h3><span class="pill">${esc(r.time)}</span></div>
+    <ul class="duty">${r.duty.map(d=>`<li>${esc(d)}</li>`).join("")}</ul>
+    <div class="tags">${(r.eq||[]).map(e=>`<span>${esc(e)}</span>`).join("")}</div>
+    ${filled
+      ? `<div class="who"><div><div class="nm">${esc(a.name)}</div>${a.phone?`<div class="ph">${esc(a.phone)}</div>`:""}</div><button class="x" data-act="clear">清除</button></div>`
+      : `<button class="assign" data-act="open">＋ 指派人員（暫未定）</button>`}
+  </div>`;
+}
+
+function groupHTML(g, q, filter){
+  let roles = g.roles.slice();
+  if(q){
+    const gHit = norm(g.name).includes(norm(q)) || norm(g.code).includes(norm(q));
+    if(!gHit) roles = roles.filter(r=>roleMatches(g,r,q));
+  }
+  if(filter==="todo") roles = roles.filter(r=>!(store[keyOf(g.id,r.id)]?.name||"").trim());
+  if(filter==="done") roles = roles.filter(r=> (store[keyOf(g.id,r.id)]?.name||"").trim());
+  if(!roles.length) return "";
+  const done = g.roles.filter(r=>(store[keyOf(g.id,r.id)]?.name||"").trim()).length;
+  const full = done === g.roles.length;
+  return `<details class="grp" data-g="${g.id}" ${(q||filter!=="all"||g.id==="cmd")?"open":""}>
+    <summary>
+      <div class="gbar" style="background:${g.color}"></div>
+      <div class="gtxt">
+        <div class="gname">${esc(g.name)}</div>
+        <div class="gsub">${esc(g.code)} · ${esc(g.hours)}</div>
+      </div>
+      <div class="gcount ${full?"full":""}">${done}/${g.roles.length}</div>
+      <div class="chev">▶</div>
+    </summary>
+    ${roles.map(r=>roleHTML(g,r)).join("")}
+  </details>`;
+}
+
+/* ---------- render ---------- */
+let filter = "all";
+let query = "";
+const listEl = document.getElementById("view-index");
+const chipsEl = document.getElementById("chips");
+
+function renderChips(){
+  const items = [{v:"all",l:"全部"}, {v:"todo",l:"未指派"}, {v:"done",l:"已指派"}]
+    .concat(CREW.map(g=>({v:"g:"+g.id, l:g.name})));
+  chipsEl.innerHTML = items.map(i=>`<button class="chip ${filter===i.v?"on":""}" data-f="${i.v}">${esc(i.l)}</button>`).join("");
+}
+
+function renderList(){
+  const parts = CREW.map(g=>groupHTML(g, query, filter)).filter(Boolean);
+  listEl.innerHTML = parts.length ? parts.join("") : `<div class="empty">無相符崗位，換個關鍵字試試。</div>`;
+}
+
+function updateStat(){
+  const n = assignedCount();
+  document.getElementById("statText").textContent = `已指派 ${n} / ${TOTAL}`;
+  document.getElementById("barFill").style.width = (TOTAL? n/TOTAL*100 : 0) + "%";
+}
+
+function refreshCounts(){
+  CREW.forEach(g=>{
+    const el = document.querySelector(`details[data-g="${g.id}"] .gcount`);
+    if(!el) return;
+    const done = g.roles.filter(r=>(store[keyOf(g.id,r.id)]?.name||"").trim()).length;
+    el.textContent = `${done}/${g.roles.length}`;
+    el.classList.toggle("full", done===g.roles.length);
+  });
+}
+
+function render(){
+  renderChips(); renderList(); updateStat();
+}
+
+/* ---------- events ---------- */
+chipsEl.addEventListener("click", e=>{
+  const b = e.target.closest(".chip");
+  if(!b) return;
+  const v = b.dataset.f;
+  filter = v;
+  if(v.startsWith("g:")){
+    filter = "all";
+    query = "";
+    document.getElementById("q").value = "";
+    render();
+    const gid = v.slice(2);
+    document.querySelectorAll("details.grp").forEach(d=>{ if(d.dataset.g===gid) d.open = true; });
+    const t = document.querySelector(`details[data-g="${gid}"]`);
+    if(t) t.scrollIntoView({behavior:"smooth", block:"start"});
+  } else {
+    render();
+  }
+});
+
+document.getElementById("q").addEventListener("input", e=>{
+  query = e.target.value.trim();
+  renderList();
+  updateStat();
+});
+document.getElementById("clearQ").addEventListener("click", ()=>{
+  query = ""; document.getElementById("q").value = ""; renderList();
+});
+
+listEl.addEventListener("click", e=>{
+  const btn = e.target.closest("[data-act]");
+  if(!btn) return;
+  const card = btn.closest(".role");
+  const k = card.dataset.k;
+  const act = btn.dataset.act;
+
+  if(act === "open"){
+    if(card.querySelector(".editor")) return;
+    const box = document.createElement("div");
+    box.className = "editor";
+    box.innerHTML = `
+      <input type="text" placeholder="姓名" class="in-name" value="${esc(store[k]?.name||"")}">
+      <input type="tel" inputmode="tel" placeholder="電話或組內代號（可空）" class="in-phone" value="${esc(store[k]?.phone||"")}">
+      <div class="erow">
+        <button class="btn primary" data-act="save">儲存</button>
+        <button class="btn ghost" data-act="cancel">取消</button>
+      </div>`;
+    btn.replaceWith(box);
+    box.querySelector(".in-name").focus();
+  }
+
+  if(act === "save"){
+    const box = btn.closest(".editor");
+    const name = box.querySelector(".in-name").value.trim();
+    const phone = box.querySelector(".in-phone").value.trim();
+    if(!name){ box.querySelector(".in-name").focus(); return; }
+    store[k] = {name, phone};
+    saveStore();
+    const [gid, rid] = k.split("/");
+    const g = CREW.find(x=>x.id===gid), r = g.roles.find(x=>x.id===rid);
+    card.outerHTML = roleHTML(g, r);
+    updateStat(); refreshCounts();
+  }
+
+  if(act === "cancel"){
+    const [gid, rid] = k.split("/");
+    const g = CREW.find(x=>x.id===gid), r = g.roles.find(x=>x.id===rid);
+    card.outerHTML = roleHTML(g, r);
+  }
+
+  if(act === "clear"){
+    delete store[k]; saveStore();
+    const [gid, rid] = k.split("/");
+    const g = CREW.find(x=>x.id===gid), r = g.roles.find(x=>x.id===rid);
+    card.outerHTML = roleHTML(g, r);
+    updateStat(); refreshCounts();
+  }
+});
+
+/* ---------- timeline ---------- */
+document.getElementById("view-time").innerHTML =
+  `<div class="tl">${TIMELINE.map(ev=>`
+    <div class="ev ${ev.hard?"hard":""}">
+      <div class="t">${esc(ev.t)}</div>
+      <h3>${esc(ev.h)}</h3>
+      <p>${esc(ev.d)}</p>
+      <span class="own">${esc(ev.o)}</span>
+    </div>`).join("")}</div>
+    <div class="panel">
+      <h2>停彩與超時處置</h2>
+      <p>09:15 為硬線，逾時即切；正式若落後，優先在「換場」吸收，其次併曲，最後才縮短社團段落 — 以上由總召一人決定，其餘人不對社團宣布。</p>
+    </div>`;
+
+/* ---------- more ---------- */
+const moreEl = document.getElementById("view-more");
+moreEl.innerHTML = `
+  <div class="panel">
+    <h2>本索引從何而來</h2>
+    <p>依〈校慶社團成果展（廠商版）節目單 v1〉之集合、一簽、二簽、彩排與正式時段，以及各團器材需求反推崗位；崗位為架構草案，人名待補。</p>
+    <dl class="kv">
+      <dt>主辦</dt><dd>高雄高商（雄商）</dd>
+      <dt>場地</dt><dd>活動中心</dd>
+      <dt>社團</dt><dd>雄商康輔、雄商熱舞、雄中熱舞、瑞祥熱舞、雄商韓舞、雄商街文、雄商民吉、前鎮吉他、瑞祥熱音、雄商熱音</dd>
+      <dt>版本</dt><dd>v1 · 架構版（31 個崗位）</dd>
+    </dl>
+  </div>
+
+  <div class="panel">
+    <h2>名單匯出／匯入</h2>
+    <p>指派結果存在本機瀏覽器。換手機或要備份，先匯出再匯入。</p>
+    <div class="erow" style="margin-top:10px">
+      <button class="btn primary" id="expBtn">匯出 JSON</button>
+      <button class="btn ghost" id="impBtn">匯入</button>
+    </div>
+    <textarea id="io" placeholder="貼上先前匯出的 JSON，再按「寫入」" style="margin-top:10px"></textarea>
+    <div class="erow" style="margin-top:8px">
+      <button class="btn ghost" id="wrBtn">寫入</button>
+    </div>
+    <div class="note">格式：{"總召組/chair":{"name":"王小明","phone":"0912…"}}；崗位鍵見各卡。</div>
+  </div>
+
+  <div class="panel">
+    <h2>待確認（沿用節目單 v1）</h2>
+    <p>一、中場「音控 ×2」指交接或兩首音樂，未定。<br>
+       二、換場多為 20–50 秒，實際必超時，需先定砍曲順序。<br>
+       三、彩排序與演出序不一致（康輔彩排第一、正式倒數第二）。<br>
+       四、09:04–09:15 共 11 分未編排，宜列緩衝。</p>
+  </div>`;
+
+document.getElementById("expBtn").addEventListener("click", ()=>{
+  const blob = new Blob([JSON.stringify(store, null, 2)], {type:"application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "雄商社展_幕後名單.json";
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 3000);
+});
+document.getElementById("impBtn").addEventListener("click", ()=>{
+  document.getElementById("io").focus();
+});
+document.getElementById("wrBtn").addEventListener("click", ()=>{
+  const raw = document.getElementById("io").value.trim();
+  if(!raw) return;
+  try{
+    const obj = JSON.parse(raw);
+    Object.keys(obj).forEach(k=>{
+      if(obj[k] && obj[k].name) store[k] = {name:String(obj[k].name), phone:String(obj[k].phone||"")};
+    });
+    saveStore(); render();
+    document.getElementById("io").value = "";
+    alert("已寫入 " + assignedCount() + " 筆指派。");
+  }catch(e){ alert("JSON 格式有誤，請檢查。"); }
+});
+
+/* ---------- tabs ---------- */
+document.getElementById("tabbar").addEventListener("click", e=>{
+  const b = e.target.closest("button[data-v]");
+  if(!b) return;
+  const v = b.dataset.v;
+  document.querySelectorAll("#tabbar button").forEach(x=>x.classList.toggle("on", x===b));
+  ["index","time","more"].forEach(k=>{
+    document.getElementById("view-"+k).classList.toggle("hidden", k!==v);
+  });
+  tools.classList.toggle("hidden", v!=="index");
+  window.scrollTo({top:0, behavior:"instant"});
+});
+
+/* ---------- theme ---------- */
+const themeBtn = document.getElementById("themeBtn");
+const applyTheme = t => {
+  document.documentElement.dataset.theme = t;
+  themeBtn.textContent = t === "dark" ? "☀" : "☾";
+  try{ localStorage.setItem("xscrew.theme", t); }catch(e){}
+};
+applyTheme(localStorage.getItem("xscrew.theme") || "light");
+themeBtn.addEventListener("click", ()=>{
+  applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+});
+
+/* ---------- sticky shadow ---------- */
+const tools = document.getElementById("tools");
+window.addEventListener("scroll", ()=>{
+  tools.classList.toggle("on", window.scrollY > 8);
+}, {passive:true});
+
+render();
+</script>
+</body>
+</html>
