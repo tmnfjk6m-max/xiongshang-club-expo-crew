@@ -64,6 +64,8 @@ html[data-theme="dark"] a.il{color:var(--accent)}
 .fig img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;background:#fff}
 .fig video{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;background:#000}
 .vid .vcap{font-size:12px;color:var(--sub);margin-top:7px;line-height:1.6}
+.vone{margin:12px 0 0}
+.vone figcaption{font-size:12px;color:var(--sub);margin-top:6px;line-height:1.6}
 .fig figcaption{font-size:12px;color:var(--sub);margin-top:7px;line-height:1.6}
 .bottombar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;background:var(--card);border-top:1px solid var(--line);
  padding:6px 0 calc(env(safe-area-inset-bottom) + 6px)}
@@ -137,8 +139,8 @@ a.jump b{color:var(--brand2)}
       <p style="font-size:13.5px;margin:4px 0">③ <b>甲面 OUTPUT → 混音系統一軌</b>（XLR 平衡）：音量由混音器增益決定，<b>與音箱互不相奪</b>。</p>
       <div class="alert"><b>LINK 只出不入</b>——音箱端訊號萬不可回灌 DI；XLR 一路直入混音器，不繞經音箱。</div>
       <div class="fig vid">
-        <!-- 建置提示：將示範片存為 signal-flow-demo.mp4 後重跑 build_handbook.py 即自動嵌入 --><div class="note"><b>示範影片待補</b>——影片尚未就位，稍後補上。</div>
-        <p class="vcap">示範片：音源一入、兩路同出，依①→②→③次序看。</p>
+        <figure class="vone"><video controls preload="metadata" playsinline poster="./media/route-step1.jpg"><source src="./media/route-step1.mp4" type="video/mp4">您的瀏覽器不支援內嵌影片，<a href="./media/route-step1.mp4">點此下載</a>。</video><figcaption><b>第一段</b>　XLR 出混音系統——對應上圖 ③</figcaption></figure><figure class="vone"><video controls preload="metadata" playsinline poster="./media/route-step2.jpg"><source src="./media/route-step2.mp4" type="video/mp4">您的瀏覽器不支援內嵌影片，<a href="./media/route-step2.mp4">點此下載</a>。</video><figcaption><b>第二段</b>　LINK 直通音箱、INPUT 接樂器——對應上圖 ②①</figcaption></figure>
+        <p class="vcap">兩段示範隨片走：先看第一段，再看第二段；合之即一進二出全路。</p>
       </div>
     </div>
     <div class="panel" id="install"><h2>彩排換檔時間<em>15 分窗口 · 小幫手</em></h2>

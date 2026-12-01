@@ -145,6 +145,8 @@ html[data-theme="dark"] a.il{{color:var(--accent)}}
 .fig img{{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;background:#fff}}
 .fig video{{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;background:#000}}
 .vid .vcap{{font-size:12px;color:var(--sub);margin-top:7px;line-height:1.6}}
+.vone{{margin:12px 0 0}}
+.vone figcaption{{font-size:12px;color:var(--sub);margin-top:6px;line-height:1.6}}
 .fig figcaption{{font-size:12px;color:var(--sub);margin-top:7px;line-height:1.6}}
 .bottombar{{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;background:var(--card);border-top:1px solid var(--line);
  padding:6px 0 calc(env(safe-area-inset-bottom) + 6px)}}
@@ -280,7 +282,7 @@ a.jump b{{color:var(--brand2)}}
       <div class="alert"><b>LINK 只出不入</b>——音箱端訊號萬不可回灌 DI；XLR 一路直入混音器，不繞經音箱。</div>
       <div class="fig vid">
         __ROUTE_VIDEO__
-        <p class="vcap">示範片：音源一入、兩路同出，依①→②→③次序看。</p>
+        <p class="vcap">兩段示範隨片走：先看第一段，再看第二段；合之即一進二出全路。</p>
       </div>
     </div>
     <div class="panel" id="install"><h2>彩排換檔時間<em>15 分窗口 · 小幫手</em></h2>
@@ -406,14 +408,24 @@ if(localStorage.getItem("xs-theme") === "dark") document.documentElement.dataset
 '''
 
 # ── 舞台獨立成頁 ─────────────────────────────────────────────
-VIDEO_FILE = "signal-flow-demo.mp4"
-if (OUT.parent / VIDEO_FILE).exists():
-    _route_video = ('<video controls preload="metadata" playsinline>'
-                    f'<source src="./{VIDEO_FILE}" type="video/mp4">'
-                    f'您的瀏覽器不支援內嵌影片，<a href="./{VIDEO_FILE}">點此下載</a>。</video>')
-else:
-    _route_video = ('<!-- 建置提示：將示範片存為 ' + VIDEO_FILE + ' 後重跑 build_handbook.py 即自動嵌入 -->'
-                    '<div class="note"><b>示範影片待補</b>——影片尚未就位，稍後補上。</div>')
+VIDEOS = [
+    ("media/route-step1.mp4", "第一段", "XLR 出混音系統——對應上圖 ③"),
+    ("media/route-step2.mp4", "第二段", "LINK 直通音箱、INPUT 接樂器——對應上圖 ②①"),
+]
+
+
+def _video_block(path, tag, note):
+    if (OUT.parent / path).exists():
+        poster = path.rsplit(".", 1)[0] + ".jpg"
+        poster_attr = f' poster="./{poster}"' if (OUT.parent / poster).exists() else ""
+        return ('<figure class="vone"><video controls preload="metadata" playsinline' + poster_attr + '>'
+                f'<source src="./{path}" type="video/mp4">'
+                f'您的瀏覽器不支援內嵌影片，<a href="./{path}">點此下載</a>。</video>'
+                f'<figcaption><b>{tag}</b>　{note}</figcaption></figure>')
+    return (f'<figure class="vone"><div class="note"><b>{tag}待補</b>——{note}</div></figure>')
+
+
+_route_video = "".join(_video_block(*v) for v in VIDEOS)
 TPL = TPL.replace("__ROUTE_VIDEO__", _route_video)
 
 _i = TPL.index('  <section class="view" data-v="stage" hidden>')
