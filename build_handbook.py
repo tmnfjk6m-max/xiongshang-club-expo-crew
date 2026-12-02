@@ -248,6 +248,10 @@ a.jump b{{color:var(--brand2)}}
       <div class="note"><b>唱歌麥故障</b>——由音控判定，確認故障即以<b>來賓麥</b>（來賓一／二）頂替；不另設備用麥。</div>
       <div class="note"><b>麥克風使用須知</b>——握麥開關、貼麥位置、Gate 與壓縮、六條現場提醒，A5 單面一頁；貼麥與音控組上工前各看一遍。</div>
       <a class="dl" href="./mic-guide-a5-v28.pdf" download>⤓ 下載麥克風使用須知 PDF</a><span style="font-size:12px;color:var(--sub)">A5 單面・v2.8・可列印</span>
+      <figure class="fig">
+        <a href="./mic-guide-a5-v28.png" target="_blank" rel="noopener"><img src="./mic-guide-a5-v28.png" alt="麥克風使用須知 A5 單面 v2.8：手握麥開關與貼麥位置、Gate 與壓縮示意、六條現場提醒"></a>
+        <figcaption>全頁預覽（A5 單面 v2.8）。<b>點圖可開原圖放大</b>，字小者可逕下載 PDF 列印。</figcaption>
+      </figure>
     </div>
     <div class="panel"><h2>樂器類器材<em>逐團</em></h2>
       <div class="tw"><table><thead><tr><th>團</th><th>需求</th></tr></thead><tbody>
